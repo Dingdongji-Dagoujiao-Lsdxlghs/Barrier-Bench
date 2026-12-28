@@ -78,6 +78,22 @@ $$
 
 ---
 
+## 一页纸独立引理亮点 / Standalone One-Page Geometric Gem
+
+> 📄 [**点击下载单页高清排版 PDF (`Two-Point-Projection-Variance-Lemma-1p.pdf`, 289 KB)**](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/download/v0.4-astra-2.2006712/Two-Point-Projection-Variance-Lemma-1p.pdf)
+
+将平面上一族有限线段沿线性参数 $k \in [-1, 1]$ 投影为 $p(X) + k y(X)$（假设各段切向投影 $u + kv$ 在窗口内不变号），记 $N_k(z)$ 为投影位置 $z$ 上的交点数。对任意仿射轨迹 $\ell(k) = a + b k$，令 $R(k) = \int_{\mathbb{R}} (z - \ell(k))^2 N_k(z)\,dz$，则**只需在两个高斯–勒让德节点 $k_\pm = \pm 1/\sqrt{3}$ 处观测，即可精确给出整段连续区间上的平均二阶偏差**：
+
+$$
+\frac{1}{2}\int_{-1}^{1} R(k)\,dk = \frac{R(-1/\sqrt{3}) + R(+1/\sqrt{3})}{2}
+$$
+
+* **三行证毕**：逐段换元 $dz = |u+kv|\,ds$ 后，因窗口内不变号，$R(k)$ 至多是关于 $k$ 的三次多项式，两点高斯求积精确无误差；
+* **直接用于正方形多余命中**：正方形四条边界在投影区间 $I_k$ 内几乎处处命中恰好两次，故 $\mathbf{1}_{I_k}$ 等于半份边界的命中数，可将 $N_k$ 直接换为 $N_k - \mathbf{1}_{I_k}$；
+* **同时全局最优**：当差值非负时，取 $\ell(k)$ 穿过两次观测重心，右端恰为两次未归一化方差的均值，且该直线同时在所有仿射轨迹中使左端连续积分取到最小值。
+
+---
+
 ## 正在进行中 / Ongoing Work
 
 * **持续推进中**：正在将变曲率球面（已捕获第 33 章假屏障反例 $\varepsilon(1-b)$）、多球面混合与 CT 层析矩分散度（`> 0.01`）合入下一版合卷；

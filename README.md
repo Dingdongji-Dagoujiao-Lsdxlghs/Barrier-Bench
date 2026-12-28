@@ -2,7 +2,7 @@
 
 **Measuring Absolute AI Research Capability via the Century-Old Unit-Square Opaque Set Problem**
 
-> **Status (`v0.5`, Ongoing):** Research is actively ongoing. The **Astra = 100** unconditional self-contained anchor has been updated to **`L_Q ≥ 2.2021241`** (549-page / 95-chapter monograph + 371-file exact rational/integer verification kit). A machine-checked **Lean 4** verification harness (`Spec.lean` + `#print axioms`) is planned as work in progress.
+> **Status (`v0.6`, 597-Page / 106-Chapter Milestone, Ongoing):** Research is actively ongoing. The **Astra = 100** unconditional self-contained 2D main anchor stands at **`L_Q ≥ 2.2021241`**, now accompanied by **11 major new chapters** (Ch. 93–104) spanning exact 3-component rigidity (`2.63895843…`), pure-analytic zero-interior-singularity bound (`8/3 ≈ 2.6667`), 3-interior-singularity integer bound (`19/8 = 2.375`, 169.4M combinations verified locally), moving diagonal corner windows refuting `2.362`, universal `1/4` multi-layer mist leakage, and a native 3D $S^2 \times S^2$ unit-cube bound (`> 3.002`). A machine-checked **Lean 4** verification harness (`Spec.lean` + `#print axioms`) is planned as work in progress.
 
 ---
 
@@ -23,11 +23,9 @@ Standard AI benchmarks saturate quickly and suffer from training-data contaminat
 ## 2. Main Leaderboard Rules & Scoring Scale
 
 **Unconditional Main Leaderboard Rule:**  
-Only **100% self-contained, unconditional general lower bounds** for unrestricted planar sets $B \subset \mathbb{R}^2$ qualify. Results relying on external unformalized tables (such as Youcheng Wang's `2612.08927v1`) or restricted subclasses (interior-only, connected, finite paths) are tracked separately.
+Only **100% self-contained, unconditional general lower bounds** for unrestricted planar sets $B \subset \mathbb{R}^2$ qualify. Results relying on external unformalized tables (such as Youcheng Wang's `2612.08927v1`) or restricted subclasses (interior-only, finite component counts, bounded interior odd-degree vertices) are tracked separately in Section 3.
 
 ### Logarithmic Difficulty Scale (`Astra = 100` Anchor)
-
-Because approaching $U = \sqrt{2} + \frac{\sqrt{6}}{2} \approx 2.63895843$ grows progressively harder, Barrier-Bench scores any verified unconditional lower bound $L \in [2, U)$ via the log-gap ratio anchored to **Astra's latest self-contained unconditional ceiling** ($L_{\text{ref}} = 2.2021241 \equiv 100.0$):
 
 $$\text{Score}(L) = 100 \times \frac{\ln\!\left(\frac{U - 2}{U - L}\right)}{\ln\!\left(\frac{U - 2}{U - 2.2021241}\right)}$$
 
@@ -41,7 +39,7 @@ $$\text{Score}(L) = 100 \times \frac{\ln\!\left(\frac{U - 2}{U - L}\right)}{\ln\
 | Astra `v0.1` (`facet`) | Unconditional (AI) | `2.1794341` | `86.7` | 282p / 43ch; 7.89B nodes locally verified |
 | Astra `v0.3` (`beam`) | Unconditional (AI) | `2.1854052` | `90.1` | 401p / 63ch; 3.46B nodes locally verified |
 | Astra `v0.4` (`frost`) | Unconditional (AI) | `2.2006712` | `99.1` | 506p / 86ch; 19.6B + 42.3B nodes audited |
-| **Astra `v0.5` (`tilt`, Current Anchor)** | **Unconditional (AI)** | **`2.2021241`** | **`100.0`** | **549p / 95ch; coupled angular derivative (`lens/tilt.py` direct + polar locally PASS) on `frost` spatial table** |
+| **Astra `v0.5` / `v0.6` (`tilt`, Current Anchor)** | **Unconditional (AI)** | **`2.2021241`** | **`100.0`** | **597p / 106ch; coupled angular derivative (`lens/tilt.py` direct + polar locally PASS) on `frost` spatial table** |
 | *Conditional Track (Wang + Astra)* | *Conditional (External Table)* | *`> 2.300457`* | *`167.1`* | *Depends on Wang's external contact table (`2612.08927v1`); excluded from main anchor* |
 | Near-Term Milestone Target | Unconditional Target | `2.3500000` | `208.7` | Active research target |
 | Milestone Target | Unconditional Target | `2.4000000` | `258.6` | Deep frontier |
@@ -50,79 +48,101 @@ $$\text{Score}(L) = 100 \times \frac{\ln\!\left(\frac{U - 2}{U - L}\right)}{\ln\
 
 ---
 
-## 3. What's New in `v0.5` (`549 pages / 95 chapters`)
+## 3. What's New in `v0.6` (`597 pages / 106 chapters`, 393 verified files)
 
-Compared to `v0.4` (506p / 86ch, `L_Q ≥ 2.2006712`), **`v0.5`** adds **9 major new chapters** (Ch. 84–92) and raises the self-contained unconditional general lower bound to **`2.2021241`**:
+Compared to `v0.5` (549p / 95ch), **`v0.6`** adds **11 brand-new chapters** spanning exact interior component rigidity, continuous triangle-parity bounds, universal multi-layer mist leakage, moving corner sources, joint phase-space uncertainty, and a native 3D unit-cube proof:
 
-1. **New Unconditional General Lower Bound `L_Q ≥ 2.2021241` (Ch. 89, `tilt.md` + `lens/tilt.py`)**
-   - Recovers the previously discarded angular-derivative energy $p g^{-1} Z_\theta^2$ on the projective sphere via $\theta$-integration by parts with a $\pi/2$-periodic piecewise-linear test function $G(\theta)$.
-   - Reuses the exact `frost` full-plane spatial table (`0.00313` shift bound) while verifying all **816 cubic symmetric coefficients** via **two independent exact-rational algorithms** (`direct` antiderivative expansion and `polar` polarization, both passing locally with min slack `5.01299e-5 > 0`, net lower bound `70425603/21252100000 ≈ 0.00331382 > 0.00313`).
-2. **Exact Four-Side Contact Rigidity & Rubber-Band Corridor Width Trilogy (Ch. 90–92, `press.md`, `arms.md`, `passage.md`, `motion/press.py`)**
-   - **Four-Side Contact Theorem (Ch. 90):** Any compact connected set $C$ whose convex hull $K$ projects onto $[-1/2, 1/2]$ on both axes satisfies $\mathcal{H}^1(C) + \sum_{\alpha=1}^4 \operatorname{dist}(q_\alpha, K) \ge U = \sqrt{2}+\frac{\sqrt{6}}{2}$ (proved via 32 directions, 464 non-trivial diagonals, and 143 exact-integer force-balance schemes verified by two independent recursive searches of `10,192` and `285,943` nodes—both locally PASS). Yields the general exterior-aware corollary $L + L_{\rm out} \ge U$.
-   - **Exact Equality Classification (Ch. 91):** Characterizes the 1-parameter branch-trimming family achieving equality for the 4-side functional, and proves that full straight-line opacity uniquely forces the **4-segment Jones construction** (up to $D_4$ symmetry).
-   - **Rubber-Band Corridor Width & Forced Turning Angle (Ch. 92):** Proves exact duality $D_x = \max \sum_j 2\rho_j$ between minimum horizontal bridging length and maximum total width of pairwise-disjoint vertical crossing corridors in $Q \setminus B$, giving:
-     $$\sum_j 2\rho_j \ge \frac{(U - L - L_{\rm out})_+}{2}$$
-     (e.g., any interior finite-segment barrier of length `2.40` must leave disjoint opposite-side crossing corridors of total width **`≥ 0.119479`**), plus a fragmentation-independent total turning-angle lower bound $\sum_j \operatorname{turn}(\Gamma_j) \ge (U - L)_+ \arctan(1/\sqrt{2})$.
-3. **Ordered-Path Minimax Duality & Five-Sphere-Immune `2.362` Neighborhood Exclusion (Ch. 87–88, `ordered.md`, `crossing.md`, `motion/crossing.py`)**
-   - Allows every real intersection to dynamically switch groups depending on the viewing line and proves via minimax separation that every real barrier induces two fixed path distributions $(\nu_A, \nu_C)$ satisfying $|\pi_A \wedge \pi_C| + 2\sqrt{\lambda(1-\lambda)q} \ge 1$.
-   - Exhibits a `2.362` primal distribution passing all 272 projection tests, full-width margins, old window check (`J > 1.09732`), and **five spherical cubic checks** (centered `l=2` + four shifted `l=3.4` spheres, all margins `> 0.16177`), yet strictly refuted by exact-rational $193\times 193$ ordered-path DP (`U < 0.94888`, `V < 0.94894`)—and remaining strictly `< 0.994` across an entire **`±0.002` position & tangent perturbation neighborhood** (`motion/crossing.py` locally PASS).
-4. **Diffuse Excess Tripled to `> 0.03` (Ch. 84–86, `pencil.md`, `taper.md`, `offaxis.md`, `motion/soft.py`)**
-   - Combines spherical logarithmic Green's-kernel bounds, smooth radial tapering $F(z) = \min\{1, (2/(1+|z|^2/R^2))^{3/2}\}$, and optimal tangent-distance centering to reduce the global contradiction to 8 exact-rational quadratics (`motion/soft.py` locally PASS, min `0.0024774 > 0.0024`), lifting the diffuse excess lower bound from `> 0.01` to **`> 0.03`**.
+### A. Continuous Triangle Parity & Interior Singularity Ladder (Ch. 102–104)
+- **Sharp Boundary 2-Coloring & Pure-Analytic `8/3` Theorem (Ch. 102, `tricolour.md`):** Partitions the entire slope-intercept line space $\mathcal{D}$ (measure `6`) exactly once via 4 rotated continuous families of inscribed triangles $A=(x,0), B=(0,xu), C=(1,(1-x)u)$ (common Jacobian $u\,dx\,du$). Proves:
+  1. Under standard Crofton measure, bichromatic chords of **any** measurable 2-coloring of $\partial Q$ have measure **$\le 2\sqrt{2}$** (sharp, unique equality on 2 adjacent edges vs 2 adjacent edges).
+  2. For **any** finite-segment barrier whose odd-degree endpoints all lie on $\partial Q$ (arbitrary number of boundary endpoints, arbitrary interior loops/crossings, **segments allowed to extend outside $Q$**), **$L \ge 8/3 \approx 2.666667$** — purely analytic, strictly exceeding Jones's `2.638958`!
+- **Interior Odd-Degree Endpoint Ladder up to `19/8 = 2.375` (Ch. 103, `stars.md` + `motion/stars.cpp`):** Computes the exact single-interior-point parity correction $P(a,b)$ (strictly `0` at square center; unique maximum $6 - 4\sqrt{2} \approx 0.343146$ at $(\pm\frac{\sqrt{2}-1}{2}, \pm\frac{\sqrt{2}-1}{2})$), yielding for arbitrary boundary endpoints and segments allowed outside $Q$:
+  - `0` interior odd-degree endpoints: **`8/3 ≈ 2.6667`**
+  - `≤ 1` interior odd-degree endpoint: **`(2 + 4√2)/3 ≈ 2.5523`**
+  - `≤ 2` interior odd-degree endpoints: **`(8√2 - 4)/3 ≈ 2.4379`**
+  - `≤ 3` interior odd-degree endpoints: **`19/8 = 2.375`** (**`169,446,547`** 3-cell combinations locally compiled with `-std=c++20 -O3 -ftrapv` and verified with `failed 0`!)
+  - `4` interior odd-degree endpoints: explicit `(1/5, 4/5)` counterexample at `1766/765 ≈ 2.3085` showing the sharp limit of a single fixed triangle family.
+- **Boundary-Rim Patching Bound (Ch. 104, `rims.md`):** Lifts the patching length for half-boundary main material (`2.0`) to **`1 + (2 - √2)/6 ≈ 1.097631`** (`L ≥ 3.097631`), and proves general partial-boundary bound $L \ge 2 + \max_{0 \le \rho \le 1/4} \{A(\rho) - \sqrt{2}\rho\}$.
 
-### Additional Key Highlights Retained from Earlier Releases
-- **Arbitrary-fragment zero-excess exact rigidity (Ch. 45, 70–76):** Edge direction $= 3$, diagonal direction $= U = 2.638958\ldots$ with unique 4-segment weak limit; optimal linear far-fragment cutoff `3200ε`; stability exponent tightened from $n^{4302}$ to $n^3$.
-- **Exact 6-endpoint (3-path) interior theorem (Ch. 57):** $= U$ (25,828 leaves locally verified); arbitrary-position 6-endpoint $\ge 2.45$ (403,938 leaves locally verified).
-- **Optimal meridian Sturm–Liouville constant (Ch. 67):** `1.5109482927 < λ* < 1.5109482928` via Darboux transformation (`lens/well.py` locally PASS).
-- **Standalone 1-Page Lemma (`v0.4` asset):** *Two-Point Projection Variance Formula* (Gauss–Legendre $\pm 1/\sqrt{3}$ exact variance identity, Ch. 79).
-- **3D Unit Cube Transfer (Ch. 93):** $\frac{1253}{1250}\delta$ transfer yielding $A_{\text{cube}} \ge 3.20115$ from planar improvements.
+### B. Exact Three-Component Interior Theorem (Ch. 93, `braid.md` + `motion/braid.py`)
+- Proves that **any closed barrier inside $Q$ with at most 3 connected components** (allowing arbitrary branching and loops) satisfies **$L \ge U = \sqrt{2} + \frac{\sqrt{6}}{2} \approx 2.63895843$**.
+- Extends to arbitrary additional fragments of total length $E$ (even outside $Q$) when 3 corner components split as adjacent pair + 2 single corners: **$L + \frac{4}{5} E \ge U$** (forcing $E \ge 0.298698\ldots$ at $L = 2.40$).
+- Verified locally with zero floating-point tolerances using exact cyclotomic ring arithmetic ($z^{16} - z^8 + 1 = 0$, 21 directions, 514 force schemes, 181 terminal cases, two independent searchers of `17,700` and `6,935` nodes — `PASS`).
+
+### C. Multi-Layer Thin Mist & Moving Corner Windows (Ch. 94–95, 99–101)
+- **Universal `1/4` Multi-Layer Leakage (Ch. 99–101, `multiaxis.md`, `hollow.md`, `stripes.md`, `motion/facets.py`):** Proves $\omega(\ell) \ge (1-b)_{+}(1-f+b)_{+}$ in the local weak limit — splitting total mass `1` equally across **any** $k \ge 2$ depths leaves at least **`1/4`** leaked lines, disproving naive independent-layer multiplication $(1-1/k)^k$ via exact phase-locked equality constructions for $k = 3, 4, 6$ (`motion/facets.py` locally `PASS`).
+- **Moving Corner Light Sources to Two Diagonals (Ch. 94, `diagonal.md` + `motion/diagonal.py`):** Reciprocal adjacent-edge coordinates $(p,q) = (1/s, 1/t)$ regularize the corner $1/r$ singularity into bounded diagonal bands. Across 20 exact-rational windows (without pre-grouping or shifted spheres, robust to `ε = 0.002` perturbations), refutes both `2.27` (extra length `> 0.01680`) and 5-sphere-immune **`2.362`** (extra length `> 0.007300`) — `motion/diagonal.py` locally `PASS`.
+- **Joint Position–Angle Uncertainty & Vector-Field Certificate $V_T$ (Ch. 95, `joint.md`):** Covariance-determinant uncertainty in 2D line space (50.25× penalty at correlation $r=0.99$) plus explicit smooth tangent vector-field bound $V_T = V_q + \operatorname{div} T - T^\top A_q^{-1} T > 0$ (cutting beam quadratic cost to `< 0.406×`).
+
+### D. Native 3D Unit-Cube Framework on $S^2 \times S^2$ (Ch. 96–98, `rotor.md`, `native.md`, `cube/native.py`)
+- **2D-Slice Transfer (Ch. 96):** $\mathcal{H}^2(B) \ge 3.202609$ from planar `2.2021241`.
+- **First Native 3D Proof Without 2D Slicing (Ch. 97–98):** Maps oriented 3D lines via unit quaternions to $M = S^2 \times S^2$, represents each surface hit as a rank-1 Hermitian projection of a 2D rotation, bounds contact determinant via complex Hessian $(dd^c Z)^2$ and explicit 4D kernel $(-\Delta/2 + 1)(4/R) \ge \delta_b$, tames 3D thin-tube crowding ($2 s^{3/2}$) via wasted projection area, and proves **$\mathcal{H}^2(B) > 3.002$** natively (`cube/native.py` locally `PASS`).
+
+### E. Major Foundations Retained from `v0.1`–`v0.5`
+- **Coupled angular derivative bound `L_Q ≥ 2.2021241` (Ch. 89, `lens/tilt.py` direct + polar locally PASS).**
+- **Four-side contact rigidity, unique Jones equality, & rubber-band corridor width/turning-angle trilogy (Ch. 90–92, `motion/press.py` locally PASS).**
+- **Dynamic-grouping ordered-path minimax duality & 5-sphere `2.362` refutation (Ch. 87–88, `motion/crossing.py` locally PASS).**
+- **Diffuse excess `> 0.03` (Ch. 84–86, `motion/soft.py` locally PASS).**
+- **Arbitrary-fragment zero-excess exact rigidity ($= 3$ edge / $= U$ diagonal + $n^3$ stability, Ch. 45, 70–76) & optimal meridian constant `1.5109482927 < λ* < 1.5109482928` (Ch. 67, `lens/well.py` locally PASS).**
 
 ---
 
 ## 4. Downloads & Independent Verification
 
-All release artifacts are attached under **Releases → `v0.5-astra-2.2021241`**:
+All `v0.6` release artifacts are attached under **Releases → `v0.6-astra-106ch`**:
 
-- `Square-Barrier-Monograph-549p-v0.5.pdf` (549 pages, 95 chapters, 22 MB)
-- `Square-Barrier-Sources-and-Verification-Kit-549p-v0.5.zip.partaa` (45 MB)
-- `Square-Barrier-Sources-and-Verification-Kit-549p-v0.5.zip.partab` (45 MB)
-- `Square-Barrier-Sources-and-Verification-Kit-549p-v0.5.zip.partac` (15 MB)
+- `Square-Barrier-Monograph-597p-v0.6.pdf` (597 pages, 106 chapters, 24 MB)
+- `Square-Barrier-Sources-and-Verification-Kit-597p-v0.6.zip.partaa` (45 MB)
+- `Square-Barrier-Sources-and-Verification-Kit-597p-v0.6.zip.partab` (45 MB)
+- `Square-Barrier-Sources-and-Verification-Kit-597p-v0.6.zip.partac` (15 MB)
 
 ### Reassemble & Verify Checksums
 ```bash
-cat Square-Barrier-Sources-and-Verification-Kit-549p-v0.5.zip.part* \
-  > Square-Barrier-Sources-and-Verification-Kit-549p-v0.5.zip
+cat Square-Barrier-Sources-and-Verification-Kit-597p-v0.6.zip.part* \
+  > Square-Barrier-Sources-and-Verification-Kit-597p-v0.6.zip
 
-shasum -a 256 Square-Barrier-Monograph-549p-v0.5.pdf \
-  Square-Barrier-Sources-and-Verification-Kit-549p-v0.5.zip
-# Expected PDF SHA-256: 2726964f5c7d51c675ad1e237fe8114fcd45da2c0df51264f9eab19d60c03947
-# Expected ZIP SHA-256: 62f3bc923cfe944fa5437724862ac16733e06c59356b9f1c1da90d21fcc4a1bc
+shasum -a 256 Square-Barrier-Monograph-597p-v0.6.pdf \
+  Square-Barrier-Sources-and-Verification-Kit-597p-v0.6.zip
+# Expected PDF SHA-256: dca2eb5c7234fb168cd14ff6a2901db0188325ea4094c09d8f848fadca08bd13
+# Expected ZIP SHA-256: 0e10d77e9bd868366536815b5c3eccdc1c7b8ad2ff6fcb804cfed2e1f6df26d6
 
-unzip Square-Barrier-Sources-and-Verification-Kit-549p-v0.5.zip -d barrier_v05
-cd barrier_v05
+unzip Square-Barrier-Sources-and-Verification-Kit-597p-v0.6.zip -d barrier_v06
+cd barrier_v06
 shasum -a 256 -c SHA256SUMS
 ```
 
-### Run Key `v0.5` Verifiers (Python 3.11+ recommended; C++20 for full-plane `frost` tables)
+### Run Key `v0.6` Verifiers (Python 3.11+ & C++20)
 ```bash
-# 1. Coupled angular derivative bound (L_Q >= 2.2021241, both independent methods)
+# 1. Unconditional general bound L_Q >= 2.2021241 (direct & polar 816-cubic checks)
 python3 -B -E -s -u lens/tilt.py lens/plume.json direct
 python3 -B -E -s -u lens/tilt.py lens/plume.json polar
 
-# 2. Four-side contact / Jones rigidity / corridor width (143 force schemes, 2 independent searches)
+# 2. Exact 3-interior-singularity bound 19/8 = 2.375 (169,446,547 combinations)
+clang++ -std=c++20 -O3 -ftrapv motion/stars.cpp -o /tmp/stars && /tmp/stars
+
+# 3. Multi-layer 1/4 phase cells & 3-coordinate masks
+python3 -B -E -s -u motion/facets.py
+
+# 4. Exact 3-component interior theorem = 2.63895843... (exact cyclotomic ring)
+python3 -B -E -s -u motion/braid.py
+
+# 5. Moving corner diagonal windows (20 windows, refutes 2.27 & 2.362)
+python3 -B -E -s -u motion/diagonal.py
+
+# 6. Native 3D S^2 x S^2 unit-cube bound > 3.002
+python3 -B -E -s -u cube/native.py
+
+# 7. Four-side contact / ordered-path / diffuse excess (> 0.03)
 python3 -B -E -s -u motion/press.py
-
-# 3. Ordered-path 193x193 DP + 5-sphere checks on 2.362 candidate & +/-0.002 neighborhood
 python3 -B -E -s -u motion/crossing.py
-
-# 4. Diffuse excess > 0.03 (4096 radial cells + 8 exact-rational quadratics)
 python3 -B -E -s -u motion/soft.py
 ```
 
-*(Note on local audit scope: All 371 `SHA256SUMS` entries, `lens/tilt.py` [direct + polar], `motion/press.py`, `motion/crossing.py`, `motion/soft.py`, `lens/well.py`, and the coarse/fine `frost` linear + 816-cubic SOS checks passed locally. The underlying full-plane C++ integer sweeps `lens/panel.cpp` [19.64B nodes] and `lens/strip.cpp` [42.34B nodes] shared with `v0.4` were source-audited, compiled cleanly with `-std=c++20 -O3 -ftrapv`, and checked against shipped logs `logs/frost.txt` / `logs/frost2.txt`; earlier `v0.1`/`v0.3` full-plane sweeps totaling 11.35B nodes were run to bit-for-bit completion locally.)*
+*(Local audit note: All 393 `SHA256SUMS` entries, `lens/tilt.py` [direct + polar], `motion/stars.cpp` [full 169.4M nodes with `-ftrapv`], `motion/facets.py`, `motion/braid.py`, `motion/diagonal.py`, `cube/native.py`, `motion/press.py`, `motion/crossing.py`, `motion/soft.py`, and `lens/well.py` ran and passed locally. Underlying `frost` full-plane C++ sweeps `lens/panel.cpp` [19.64B nodes] and `lens/strip.cpp` [42.34B nodes] were source-audited, compiled cleanly with `-ftrapv`, and checked against shipped logs.)*
 
 ---
 
 ## 5. Roadmap
 
-- **Push Unconditional Main Bound:** Dualize multi-sphere + ordered-path + corridor constraints to push self-contained $L_Q$ toward `2.25+ → 2.30+ → 2.35`.
-- **Lean 4 Formalization (WIP):** Formalize the problem statement in `Spec.lean` and check submitted proof terms with `#print axioms` to eliminate all human/code-audit trust assumptions.
+- **Push Unconditional Main Bound:** Dualize multi-sphere + ordered-path + moving-corner + vector-field $V_T$ + parity-matching constraints to push self-contained $L_Q$ toward `2.25+ → 2.30+ → 2.35`.
+- **Lean 4 Formalization (WIP):** Formalize the problem statement in `Spec.lean` and verify submitted proof terms via `#print axioms`.

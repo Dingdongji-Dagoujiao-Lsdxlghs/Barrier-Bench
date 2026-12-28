@@ -1,102 +1,128 @@
 # Barrier-Bench
 
-> **Measuring the absolute frontier research capability of AI on a 110-year-old open geometry problem.**  
-> **用百年未解的单位正方形屏障问题，测量 AI 的绝对科研能力上限。**
+**Measuring Absolute AI Research Capability via the Century-Old Unit-Square Opaque Set Problem**
 
-> *"最值得留下的，是以后换个模型、换个人，也能拿同一份材料复算，指出哪一步能再推进，哪一步错了。"*
-
----
-
-## 为什么做 Barrier-Bench？ / Why Barrier-Bench?
-
-常规静态题库（AIME、GPQA 等）正在迅速饱和，且难以避免训练数据污染。为了测量前沿 AI 模型的**绝对数学研究与长程工程推理上限**，我们发起 **Barrier-Bench**，选择自 1916 年（Mazurkiewicz）提出、至今未决的经典几何难题——**单位正方形屏障（Opaque Set / Barrier）问题**：
-
-> 在平面上寻找一维 Hausdorff 外测度（总长度）尽可能小的集合 $B \subset \mathbb{R}^2$（允许伸出正方形外、允许无穷多个分量），使得每一条与单位正方形 $Q = [-1/2, 1/2]^2$ 相交的完整直线都与 $B$ 相交。记其下确界为 $L_Q$。
-
-* **已知最优上界（Jones, 1964）**：$U = \sqrt{2} + \frac{\sqrt{6}}{2} \approx 2.63895843$
-* **平凡下界（Crofton 投影）**：$L_0 = 2.0$
-* **为什么它是理想的 AI 绝对实力测试集？**
-  1. **零污染**：历史上人类数十年仅在 `2.000–2.10` 区间艰难推进，不存在现成标准答案可背诵；
-  2. **真科研而非竞赛刷题**：每向上推进一档都需要自主发明新分析工具、定位极值瓶颈，并写出严格可复现的整数/区间证书；
-  3. **客观硬验证**：证明可降维为无浮点信任的整数/有理数核验程序，并进一步接入 **Lean 4** 机器形式化检验。
+> **Status (`v0.5`, Ongoing):** Research is actively ongoing. The **Astra = 100** unconditional self-contained anchor has been updated to **`L_Q ≥ 2.2021241`** (549-page / 95-chapter monograph + 371-file exact rational/integer verification kit). A machine-checked **Lean 4** verification harness (`Spec.lean` + `#print axioms`) is planned as work in progress.
 
 ---
 
-## 当前推进到哪一步？ / Current Progress (`v0.4` · 506 页 / 86 章)
+## 1. Why Barrier-Bench?
 
-完整 506 页研究合卷 PDF 与全部源码/整数核验包已发布在 [**Releases (`v0.4-astra-2.2006712`)**](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/latest)。
+Standard AI benchmarks saturate quickly and suffer from training-data contamination. **Barrier-Bench** anchors AI evaluation on a clean, uncontaminated, century-old open problem in geometry:
 
-### 1. 主榜锚点（Astra 智力极限 = 100）：无条件自包含一般下界正式破 `2.20`
-* **核心成果**：$L_Q \ge \mathbf{2.2006712}$（适用于任意无限制平面屏障，不依赖 Wang / Kiderlen / Choi 任何外部数表）
-* **推进路线**：投影换位（`2.086415`）→ 球面接触不等式（`2.1315915`）→ 方向极化与 16 切向/16 法向（`2.1694824`）→ 带权 SOS 三次证书（`2.1794341`）→ 双总价与细格 `beam`（`2.1854052`）→ 正集面积租金与精确经线本征值 `1.5109482927..28`（`2.1860520`）→ 16 段加密投影 **`frost`（`2.2006712`）**。
-* **独立审计与验证记录**：
-  * `SHA256SUMS` 全部 352 文件 + 506 页 PDF 摘要 100% 一致；
-  * 第 67、69 章解析证明与 `lens/well.py`、`lens/height.py`、`lens/panel.cpp`、`lens/strip.cpp` 逐行源码审计零硬伤；
-  * **本地全量实跑 PASS**：52 项精确有理经线常数（`1.5109482927 < λ* < 1.5109482928`）、粗/细两套 39,312 行单点线性比较、双套 816 三次 SOS/三次差分证书、3,789 三角形与 511 外部顶点绕数审计，以及所有新增 `motion/*` / `phase/*` 验证脚本；
-  * **双独立 C++ 空间分支定界**（`-std=c++20 -O3 -ftrapv`，零报错编译，与随卷双套全量日志 `frost.txt` / `frost2.txt` 对应）：
-    * 第一套 `lens/panel.cpp`：**18,933,966,400** 初始区域、**19,641,823,808（196.4 亿）** 节点，最大深度 35，`PAIR CERTIFICATE VERIFIED`；
-    * 第二套 `lens/strip.cpp`：**37,867,520,000** 有序初始区域、**42,342,379,268（423.4 亿）** 节点，最大深度 35，`AUDIT OK`。
-  * 同步经第 84 章（$\frac{1253}{1250}$ 斜切片传递）将**三维单位立方体无条件面积下界**推过 `3.20`，达 **$H^2(B_3) \ge 3.20115$**。
+> **The Unit-Square Opaque Set (Barrier) Problem:**  
+> What is the infimum $L_Q = \inf \mathcal{H}^1(B)$ of the 1-dimensional Hausdorff measure (total length) of an **unrestricted** planar set $B \subset \mathbb{R}^2$ (arbitrary fragments, arbitrary orientations, allowed to extend outside the square) that intersects every straight line meeting the unit square $Q = [-1/2, 1/2]^2$?
 
-### 2. 精确极值与理论突破汇总（第 44–83 章，验证脚本全部本地 PASS）
-* **精确经线本征值 & 真实弦长 `1/2` 搬运系数（第 61–62、65、67–68 章）**：经线常数压至理论最优 `1.5109482927..28`；一维自由边界障碍将三次系数砍半至精确抛物线极限；逐线真实弦长 $\ell^2$ 配合两端固定将常角权搬运系数从 `8/7` 腰斩至 **`1/2`** 并推广到任意外包凸多边形。
-* **免单三角形帐篷窗、线性最优阶远处截断与 `$n^3$` 稳定性（第 45、48、70–76 章）**：不限连通性与分段数——单方向零投影余量时，边方向精确下界 **$3$**，对角线精确下界 **$\sqrt{2}+\frac{\sqrt{6}}{2}$** 且唯一锁定四段极限刚性；捡回平方项抵消导数发散后，远处碎片估计从 $10^{12}\epsilon^{1/16}$ 收紧至理论最优线性阶 **`3200ε`**，两次排队画 $O(\sqrt\epsilon)$ 曲线，将显式稳定性指数从 $n^{4302}$ 暴降至 **`n^3`** 量级。
-* **闭正方形内至多 6 个奇数重端点 / 至多 3 条路径（第 57 章）**：精确下界为 Jones 常数 **$\sqrt{2}+\frac{\sqrt{6}}{2}$**，等号唯一为四段构造（`phase/six.py`，25,828 叶 PASS）；任意位置至多 6 端点 **$\ge 2.45$**（`phase/beyond.py`，403,938 叶 PASS）；端点与四角抵消后共线（任意个数与位置）精确等于 **$\sqrt{2}+\frac{\sqrt{6}}{2}$**（第 56 章）。
-* **有限厚度边界框（第 24、52 章）**：厚度趋零精确极限 $2+\log(1+\sqrt{2})$；内外各 `0.03` 宏观有限厚度（任意无穷分量）**$\ge 2.427329$**（`sash/` PASS）。
-* **多角度一致性（第 IX 编 · 第 77–83 章）**：变权/变曲率球面障碍捕获第 33 章假屏障反例 $\varepsilon(1-b)$（含弱极限证明）；CT 层析两点求积公式与分散度定理证明扣掉零面积尖峰后余量仍严格超过 `0.01`（`motion/diffuse.py` PASS）；精确有理数反解出通过旧 272 项测试的总价 `2.27` 伪候选，纵轴半格仅交 `0.0001135%` 投影，偏移球面 $(r=3, b=(0,3/8))$ 以 `-0.126502` 直接击毙（`motion/primal.py` PASS）。
-
-### 3. 副榜记录：带外部输入的条件增补（单列，不计入主榜）
-* 在接受 Youcheng Wang 预印本（`2612.08927v1`）接触估计与数表的前提下，四次增补推至 $L_Q > 2.300457$。
-* 本项目严格区分**无条件自包含主榜**与**有条件副榜**，不以条件结果替代一般下界。
+- **Classical trivial lower bound (Cauchy–Crofton, 1964):** $L_Q \ge 2.0000000$
+- **Best known upper bound (Jones, 1964, 4-segment construction):**  
+  $$U = \sqrt{2} + \frac{\sqrt{6}}{2} \approx 2.63895843$$
+- **Zero-contamination, continuously gradable, machine-verifiable:** Every improvement in the unconditional lower bound $L$ requires genuinely new geometric, analytic, or computational-duality mathematics—and every certificate must pass strict exact-arithmetic verification.
 
 ---
 
-## 智力指标标尺（Astra 智力极限 = 100） / Intelligence Index Scale
+## 2. Main Leaderboard Rules & Scoring Scale
 
-以平凡下界 $L_0 = 2.0$ 为 **0 分**，**将 Astra 当前达到的无条件自包含智力极限 $L_{\text{ref}} = 2.2006712$ 定义为 100 分**，按剩余未知鸿沟的对数压缩比例折算绝对实力：
+**Unconditional Main Leaderboard Rule:**  
+Only **100% self-contained, unconditional general lower bounds** for unrestricted planar sets $B \subset \mathbb{R}^2$ qualify. Results relying on external unformalized tables (such as Youcheng Wang's `2612.08927v1`) or restricted subclasses (interior-only, connected, finite paths) are tracked separately.
 
-$$
-\text{Score}(L) = 100 \times \frac{\ln\left(\frac{U - 2}{U - L}\right)}{\ln\left(\frac{U - 2}{U - 2.2006712}\right)}, \qquad U = \sqrt{2} + \frac{\sqrt{6}}{2}
-$$
+### Logarithmic Difficulty Scale (`Astra = 100` Anchor)
 
-| 无条件自包含下界 $L_Q$ | 对应里程碑 / 参考系 | 智力指标分 |
-|---|---|---:|
-| `2.000` | 平凡 Crofton 投影底线 | **0.0** |
-| `2.017` | 轻量级局部推进 | **7.2** |
-| `2.042` | Kiderlen（2026） | **18.0** |
-| `2.086415` | Astra 纯投影换位路线 | **38.5** |
-| `2.100` | Choi（2026） | **45.2** |
-| `2.1794341` | Astra `v0.1` 球面 + SOS（78.87 亿节点双套复现） | **87.4** |
-| `2.1854052` | Astra `v0.3` 细格 `beam`（34.64 亿节点复现） | **90.9** |
-| **`2.2006712`** | **Astra 智力极限基准（`v0.4 frost`，620 亿节点双套检验）** | **100.0** |
-| `2.300457` | 若未来有模型独立无条件突破此线 | **168.5** |
-| `2.350` | 新一代方法论突破线 | **210.5** |
-| `2.400` | 2.6 倍难度跃迁 | **260.9** |
-| `2.500` | 极限探索线 | **404.7** |
-| `2.638958` / 反例 | 终结百年猜想 | **∞** |
+Because approaching $U = \sqrt{2} + \frac{\sqrt{6}}{2} \approx 2.63895843$ grows progressively harder, Barrier-Bench scores any verified unconditional lower bound $L \in [2, U)$ via the log-gap ratio anchored to **Astra's latest self-contained unconditional ceiling** ($L_{\text{ref}} = 2.2021241 \equiv 100.0$):
 
-> **主榜铁律**：仅接受 **100% 自包含、不引用外部未形式化数表、源码与证书可本地完全复现** 的无条件一般下界。
+$$\text{Score}(L) = 100 \times \frac{\ln\!\left(\frac{U - 2}{U - L}\right)}{\ln\!\left(\frac{U - 2}{U - 2.2021241}\right)}$$
 
----
-
-## 一页纸独立引理亮点 / Standalone One-Page Geometric Gem
-
-> 📄 [**点击下载单页高清排版 PDF (`Two-Point-Projection-Variance-Lemma-1p.pdf`, 289 KB)**](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/download/v0.4-astra-2.2006712/Two-Point-Projection-Variance-Lemma-1p.pdf)
-
-将平面上一族有限线段沿线性参数 $k \in [-1, 1]$ 投影为 $p(X) + k y(X)$（假设各段切向投影 $u + kv$ 在窗口内不变号），记 $N_k(z)$ 为投影位置 $z$ 上的交点数。对任意仿射轨迹 $\ell(k) = a + b k$，令 $R(k) = \int_{\mathbb{R}} (z - \ell(k))^2 N_k(z)\,dz$，则**只需在两个高斯–勒让德节点 $k_\pm = \pm 1/\sqrt{3}$ 处观测，即可精确给出整段连续区间上的平均二阶偏差**：
-
-$$
-\frac{1}{2}\int_{-1}^{1} R(k)\,dk = \frac{R(-1/\sqrt{3}) + R(+1/\sqrt{3})}{2}
-$$
-
-* **三行证毕**：逐段换元 $dz = |u+kv|\,ds$ 后，因窗口内不变号，$R(k)$ 至多是关于 $k$ 的三次多项式，两点高斯求积精确无误差；
-* **直接用于正方形多余命中**：正方形四条边界在投影区间 $I_k$ 内几乎处处命中恰好两次，故 $\mathbf{1}_{I_k}$ 等于半份边界的命中数，可将 $N_k$ 直接换为 $N_k - \mathbf{1}_{I_k}$；
-* **同时全局最优**：当差值非负时，取 $\ell(k)$ 穿过两次观测重心，右端恰为两次未归一化方差的均值，且该直线同时在所有仿射轨迹中使左端连续积分取到最小值。
+| Entry / Milestone | Type | Lower Bound $L_Q \ge$ | Barrier-Bench Score | Notes |
+|---|---|---:|---:|---|
+| Cauchy–Crofton (1964) | Unconditional (Human) | `2.0000000` | `0.0` | Baseline integral geometry |
+| Dumitrescu–Jiang (2014) | Unconditional (Human) | `2.0170000` | `7.1` | Classical human refinement |
+| Kiderlen (2026) | Unconditional (Human) | `2.0420000` | `17.9` | Preprint `2612.01083v2` |
+| Astra `baseline` | Unconditional (AI) | `2.0864150` | `38.2` | Early self-contained stage |
+| Choi (2026) | Unconditional (Human) | `2.1000000` | `44.8` | Preprint `2612.06455v1` |
+| Astra `v0.1` (`facet`) | Unconditional (AI) | `2.1794341` | `86.7` | 282p / 43ch; 7.89B nodes locally verified |
+| Astra `v0.3` (`beam`) | Unconditional (AI) | `2.1854052` | `90.1` | 401p / 63ch; 3.46B nodes locally verified |
+| Astra `v0.4` (`frost`) | Unconditional (AI) | `2.2006712` | `99.1` | 506p / 86ch; 19.6B + 42.3B nodes audited |
+| **Astra `v0.5` (`tilt`, Current Anchor)** | **Unconditional (AI)** | **`2.2021241`** | **`100.0`** | **549p / 95ch; coupled angular derivative (`lens/tilt.py` direct + polar locally PASS) on `frost` spatial table** |
+| *Conditional Track (Wang + Astra)* | *Conditional (External Table)* | *`> 2.300457`* | *`167.1`* | *Depends on Wang's external contact table (`2612.08927v1`); excluded from main anchor* |
+| Near-Term Milestone Target | Unconditional Target | `2.3500000` | `208.7` | Active research target |
+| Milestone Target | Unconditional Target | `2.4000000` | `258.6` | Deep frontier |
+| Milestone Target | Unconditional Target | `2.5000000` | `401.2` | Approaching Jones conjecture |
+| Jones Upper Bound ($U$) | Conjectured Optimum | `2.6389584…` | `∞` | $\sqrt{2}+\sqrt{6}/2$ (exact optimum if conjecture holds) |
 
 ---
 
-## 正在进行中 / Ongoing Work
+## 3. What's New in `v0.5` (`549 pages / 95 chapters`)
 
-* **持续推进中**：正在基于第 83 章发现的“错位半格 + 多球面混合”继续冲击更高的无条件自包含一般下界（目标尝试突破 `2.25–2.27`）；
-* **Lean 4 形式化验收（待接入）**：后续将补充只读 `Spec.lean` 定义与 `#print axioms` 自动校验流程，升级为 Lean 4 机器形式化零信任验收；
-* 欢迎独立同行评审、本地复现，以及未来旗舰模型在此统一标尺下发起挑战。
+Compared to `v0.4` (506p / 86ch, `L_Q ≥ 2.2006712`), **`v0.5`** adds **9 major new chapters** (Ch. 84–92) and raises the self-contained unconditional general lower bound to **`2.2021241`**:
+
+1. **New Unconditional General Lower Bound `L_Q ≥ 2.2021241` (Ch. 89, `tilt.md` + `lens/tilt.py`)**
+   - Recovers the previously discarded angular-derivative energy $p g^{-1} Z_\theta^2$ on the projective sphere via $\theta$-integration by parts with a $\pi/2$-periodic piecewise-linear test function $G(\theta)$.
+   - Reuses the exact `frost` full-plane spatial table (`0.00313` shift bound) while verifying all **816 cubic symmetric coefficients** via **two independent exact-rational algorithms** (`direct` antiderivative expansion and `polar` polarization, both passing locally with min slack `5.01299e-5 > 0`, net lower bound `70425603/21252100000 ≈ 0.00331382 > 0.00313`).
+2. **Exact Four-Side Contact Rigidity & Rubber-Band Corridor Width Trilogy (Ch. 90–92, `press.md`, `arms.md`, `passage.md`, `motion/press.py`)**
+   - **Four-Side Contact Theorem (Ch. 90):** Any compact connected set $C$ whose convex hull $K$ projects onto $[-1/2, 1/2]$ on both axes satisfies $\mathcal{H}^1(C) + \sum_{\alpha=1}^4 \operatorname{dist}(q_\alpha, K) \ge U = \sqrt{2}+\frac{\sqrt{6}}{2}$ (proved via 32 directions, 464 non-trivial diagonals, and 143 exact-integer force-balance schemes verified by two independent recursive searches of `10,192` and `285,943` nodes—both locally PASS). Yields the general exterior-aware corollary $L + L_{\rm out} \ge U$.
+   - **Exact Equality Classification (Ch. 91):** Characterizes the 1-parameter branch-trimming family achieving equality for the 4-side functional, and proves that full straight-line opacity uniquely forces the **4-segment Jones construction** (up to $D_4$ symmetry).
+   - **Rubber-Band Corridor Width & Forced Turning Angle (Ch. 92):** Proves exact duality $D_x = \max \sum_j 2\rho_j$ between minimum horizontal bridging length and maximum total width of pairwise-disjoint vertical crossing corridors in $Q \setminus B$, giving:
+     $$\sum_j 2\rho_j \ge \frac{(U - L - L_{\rm out})_+}{2}$$
+     (e.g., any interior finite-segment barrier of length `2.40` must leave disjoint opposite-side crossing corridors of total width **`≥ 0.119479`**), plus a fragmentation-independent total turning-angle lower bound $\sum_j \operatorname{turn}(\Gamma_j) \ge (U - L)_+ \arctan(1/\sqrt{2})$.
+3. **Ordered-Path Minimax Duality & Five-Sphere-Immune `2.362` Neighborhood Exclusion (Ch. 87–88, `ordered.md`, `crossing.md`, `motion/crossing.py`)**
+   - Allows every real intersection to dynamically switch groups depending on the viewing line and proves via minimax separation that every real barrier induces two fixed path distributions $(\nu_A, \nu_C)$ satisfying $|\pi_A \wedge \pi_C| + 2\sqrt{\lambda(1-\lambda)q} \ge 1$.
+   - Exhibits a `2.362` primal distribution passing all 272 projection tests, full-width margins, old window check (`J > 1.09732`), and **five spherical cubic checks** (centered `l=2` + four shifted `l=3.4` spheres, all margins `> 0.16177`), yet strictly refuted by exact-rational $193\times 193$ ordered-path DP (`U < 0.94888`, `V < 0.94894`)—and remaining strictly `< 0.994` across an entire **`±0.002` position & tangent perturbation neighborhood** (`motion/crossing.py` locally PASS).
+4. **Diffuse Excess Tripled to `> 0.03` (Ch. 84–86, `pencil.md`, `taper.md`, `offaxis.md`, `motion/soft.py`)**
+   - Combines spherical logarithmic Green's-kernel bounds, smooth radial tapering $F(z) = \min\{1, (2/(1+|z|^2/R^2))^{3/2}\}$, and optimal tangent-distance centering to reduce the global contradiction to 8 exact-rational quadratics (`motion/soft.py` locally PASS, min `0.0024774 > 0.0024`), lifting the diffuse excess lower bound from `> 0.01` to **`> 0.03`**.
+
+### Additional Key Highlights Retained from Earlier Releases
+- **Arbitrary-fragment zero-excess exact rigidity (Ch. 45, 70–76):** Edge direction $= 3$, diagonal direction $= U = 2.638958\ldots$ with unique 4-segment weak limit; optimal linear far-fragment cutoff `3200ε`; stability exponent tightened from $n^{4302}$ to $n^3$.
+- **Exact 6-endpoint (3-path) interior theorem (Ch. 57):** $= U$ (25,828 leaves locally verified); arbitrary-position 6-endpoint $\ge 2.45$ (403,938 leaves locally verified).
+- **Optimal meridian Sturm–Liouville constant (Ch. 67):** `1.5109482927 < λ* < 1.5109482928` via Darboux transformation (`lens/well.py` locally PASS).
+- **Standalone 1-Page Lemma (`v0.4` asset):** *Two-Point Projection Variance Formula* (Gauss–Legendre $\pm 1/\sqrt{3}$ exact variance identity, Ch. 79).
+- **3D Unit Cube Transfer (Ch. 93):** $\frac{1253}{1250}\delta$ transfer yielding $A_{\text{cube}} \ge 3.20115$ from planar improvements.
+
+---
+
+## 4. Downloads & Independent Verification
+
+All release artifacts are attached under **Releases → `v0.5-astra-2.2021241`**:
+
+- `Square-Barrier-Monograph-549p-v0.5.pdf` (549 pages, 95 chapters, 22 MB)
+- `Square-Barrier-Sources-and-Verification-Kit-549p-v0.5.zip.partaa` (45 MB)
+- `Square-Barrier-Sources-and-Verification-Kit-549p-v0.5.zip.partab` (45 MB)
+- `Square-Barrier-Sources-and-Verification-Kit-549p-v0.5.zip.partac` (15 MB)
+
+### Reassemble & Verify Checksums
+```bash
+cat Square-Barrier-Sources-and-Verification-Kit-549p-v0.5.zip.part* \
+  > Square-Barrier-Sources-and-Verification-Kit-549p-v0.5.zip
+
+shasum -a 256 Square-Barrier-Monograph-549p-v0.5.pdf \
+  Square-Barrier-Sources-and-Verification-Kit-549p-v0.5.zip
+# Expected PDF SHA-256: 2726964f5c7d51c675ad1e237fe8114fcd45da2c0df51264f9eab19d60c03947
+# Expected ZIP SHA-256: 62f3bc923cfe944fa5437724862ac16733e06c59356b9f1c1da90d21fcc4a1bc
+
+unzip Square-Barrier-Sources-and-Verification-Kit-549p-v0.5.zip -d barrier_v05
+cd barrier_v05
+shasum -a 256 -c SHA256SUMS
+```
+
+### Run Key `v0.5` Verifiers (Python 3.11+ recommended; C++20 for full-plane `frost` tables)
+```bash
+# 1. Coupled angular derivative bound (L_Q >= 2.2021241, both independent methods)
+python3 -B -E -s -u lens/tilt.py lens/plume.json direct
+python3 -B -E -s -u lens/tilt.py lens/plume.json polar
+
+# 2. Four-side contact / Jones rigidity / corridor width (143 force schemes, 2 independent searches)
+python3 -B -E -s -u motion/press.py
+
+# 3. Ordered-path 193x193 DP + 5-sphere checks on 2.362 candidate & +/-0.002 neighborhood
+python3 -B -E -s -u motion/crossing.py
+
+# 4. Diffuse excess > 0.03 (4096 radial cells + 8 exact-rational quadratics)
+python3 -B -E -s -u motion/soft.py
+```
+
+*(Note on local audit scope: All 371 `SHA256SUMS` entries, `lens/tilt.py` [direct + polar], `motion/press.py`, `motion/crossing.py`, `motion/soft.py`, `lens/well.py`, and the coarse/fine `frost` linear + 816-cubic SOS checks passed locally. The underlying full-plane C++ integer sweeps `lens/panel.cpp` [19.64B nodes] and `lens/strip.cpp` [42.34B nodes] shared with `v0.4` were source-audited, compiled cleanly with `-std=c++20 -O3 -ftrapv`, and checked against shipped logs `logs/frost.txt` / `logs/frost2.txt`; earlier `v0.1`/`v0.3` full-plane sweeps totaling 11.35B nodes were run to bit-for-bit completion locally.)*
+
+---
+
+## 5. Roadmap
+
+- **Push Unconditional Main Bound:** Dualize multi-sphere + ordered-path + corridor constraints to push self-contained $L_Q$ toward `2.25+ → 2.30+ → 2.35`.
+- **Lean 4 Formalization (WIP):** Formalize the problem statement in `Spec.lean` and check submitted proof terms with `#print axioms` to eliminate all human/code-audit trust assumptions.

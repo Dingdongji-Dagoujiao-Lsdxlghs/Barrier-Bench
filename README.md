@@ -2,20 +2,23 @@
 
 **Measuring Absolute AI Research Capability via the Century-Old Unit-Square Opaque Set Problem**
 
-> ### 🏆 Major Solved Sub-Problem (Companion Flagship — Dual-Verified in 29 Seconds)
-> **Complete Resolution of the General Convex-Shell Opaque Set Problem ([`companion-all-convex-shells-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-all-convex-shells-v1.0), 34p / 24ch):**  
-> **Theorem.** *For every sequence of closed convex sets $K_j \supseteq Q = [0,1]^2$ (arbitrary shape, no smoothness/symmetry/boundedness assumptions, allowed to vary at every step) and finite-length barriers $B_j$ with $\delta_j \downarrow 0$ and $\mathcal{H}^1(\{X \in B_j : \operatorname{dist}(X, \partial K_j) > \delta_j\}) \to 0$,*
-> $$\liminf_{j \to \infty} \mathcal{H}^1(B_j) > 2.64 > U = \sqrt{2} + \frac{\sqrt{6}}{2} = 2.6389584337\ldots$$
-> *Consequently, there exists a uniform positive-thickness constant $\eta > 0$ such that every barrier $B$ with $\mathcal{H}^1(B) \le 2.64$ and every closed convex set $K \supseteq Q$ satisfy $\mathcal{H}^1(\{X \in B : \operatorname{dist}(X, \partial K) > \eta\}) \ge \eta$.*
+> ### 🏆 Major Solved Problem (Companion Flagship — Triple-Verified in 20 Seconds)
+> **Complete Resolution of the Pure Exterior Barrier Problem ([`companion-pure-exterior-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-pure-exterior-v1.0), 12p + 1p Explicit-$\eta$ Note):**  
+> **Theorem.** *Let $Q = [0,1]^2$, $Q^\circ = (0,1)^2$. For EVERY planar barrier $B \subset \mathbb{R}^2$ meeting every line intersecting $Q$, writing $L = \mathcal{H}^1(B)$ and $\varepsilon = \mathcal{H}^1(B \cap Q^\circ)$:*
+> $$L + 6\,900\,000\,\varepsilon > 2.6431.$$
+> *In particular, **every pure exterior barrier** ($B \cap (0,1)^2 = \varnothing$, dropping all convex-shell assumptions and allowing boundary $\partial Q$, arbitrary non-convex thick multilayer staggered shards across all four lunes, infinite disconnected components, unbounded finite-length sets, and purely 1-unrectifiable parts) strictly exceeds the Jones construction:*
+> $$\mathcal{H}^1(B) > 2.6431 > U = \sqrt{2} + \frac{\sqrt{6}}{2} = 2.6389584337\ldots$$
+> *Moreover, any barrier with $L \le U$ must place strictly positive length $\varepsilon > 6.00 \times 10^{-10}$ inside $Q^\circ$; and for every barrier with $L \le 2.64 + \eta$ ($\eta = 4 \times 10^{-10}$), the **same fixed interior subset** $F = B \cap (1/20\,000,\, 1 - 1/20\,000)^2$ has $\mathcal{H}^1(F) > 4 \times 10^{-10}$ and lies at distance $> 1/20\,000$ from **every** enclosing set $\partial K$ ($K \supseteq Q$) simultaneously.*
 >
-> **Verification & Honest Scope:** Independently certified across the entire 6D parameter space (`3,657` nodes, `1,817` paid leaves) by two distinct `-ftrapv` C++17 integer verifiers — **Pass A** (planar arrangement sweep: **`2.64054830`** at node `#2648`) and **Pass B** (homogeneous projective triangle clipping + squared bisection: **`2.64054831`** at node `#2648`) — plus **4/4 maliciously corrupted-certificate rejection tests** (`~29 s` total replay via `python3 replay.py`). *Note: This is a computer-assisted proof pending formal human peer review; it completely eliminates all barriers concentrating on any single enclosing convex shell, while the unrestricted full-plane Jones conjecture $L_Q = U$ (allowing interior or multilayer dispersed material) remains open.*
+> **Verification & Honest Scope:** Powered by a weighted opposite-side projection-gap product inequality (Lipschitz Green's theorem + $h \ge 0$ projection monotonicity) and certified across all `27` parameter rectangles (`51` certificates, `881` beam windows) by three independent exact-arithmetic verifiers (`~20 s` total replay): **`check.py` + `weak.py` + `strong.cpp`** (`8,773,521` boxes, `-ftrapv`, min rational `2.643501555`, tail `2.643106`), **`crosscheck.py`** (independent quadratic-root weak audit), and **`transverse.py` + `transverse.cpp`** (`8,654,111` boxes, `-ftrapv`, independent midpoint-intercept coordinates + selftests). *Note: Computer-assisted proof pending formal human peer review; completely eliminates the entire pure-exterior class, while the unrestricted full-plane Jones conjecture $L_Q = U$ (allowing strictly positive interior length $\varepsilon > 0$) remains open.*
 
 ---
 
 > **Main Benchmark Track (`v0.9`, 724-Page / 124-Chapter Edition + 119-Page Excerpt, Ongoing):** The **Astra = 100** unconditional self-contained 2D main anchor stands at **`L_Q ≥ 2.2227660006`** (563 verified files, 3D unit-cube slice transfer **`≥ 3.22330063900144`**), powered by a full-plane `A = 2.225` 32-tangent / 24-direction spatial certificate double-verified across **`557,448,517,312`** (Pass 1) and **`1,114,894,794,752`** (Pass 2, 1.115 trillion) starting region pairs. *(Gen-1 finale `A = 2.227` double pass has completed at **`L_Q ≥ 2.2247292490`** — see [audit log](logs/full-plane-double-audit-2.2247292490.txt) and Section 6; `v0.9` remains `Latest` until the full `2.2247292490` monograph & kit are archived.)* A machine-checked **Lean 4** verification harness (`Spec.lean` + `#print axioms`) is planned as work in progress.
 >
-> **Companion Structural Track (Section 4 — Strictly Separated from `Astra = 100`):** Six independent peer-reviewable companion monographs exploring the problem **from the opposite / structural direction** (never altering the unconditional full-plane anchor `v0.9`):
-> - **[Flagship / #6] [`companion-all-convex-shells-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-all-convex-shells-v1.0)** (34p / 24ch): **Complete uniform lower bound $B^* > 2.64 > U$ for ALL closed convex shells $K_j \supseteq Q$** + uniform positive-thickness stability $\eta > 0$ (dual integer verifiers `2.64054830` / `2.64054831` + 4/4 mutation rejections).
+> **Companion Structural Track (Section 4 — Strictly Separated from `Astra = 100`):** Seven independent peer-reviewable companion monographs exploring the problem **from the opposite / structural direction** (never altering the unconditional full-plane anchor `v0.9`):
+> - **[🏆 Flagship / #7] [`companion-pure-exterior-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-pure-exterior-v1.0)** (12p + 1p explicit-$\eta$ note): **Complete resolution of the Pure Exterior Barrier Problem — $L + 6\,900\,000\,\varepsilon > 2.6431 > U$** for ALL barriers (no convex-shell assumption, all four lunes & arbitrary non-convex multilayer shards eliminated; forced interior length $\varepsilon > 6.00 \times 10^{-10}$ & simultaneous interior depth $> 1/20\,000$ with explicit $\eta = 4 \times 10^{-10}$; triple-verified in `20 s`).
+> - **[#6] [`companion-all-convex-shells-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-all-convex-shells-v1.0)** (34p / 24ch): **Complete uniform lower bound $B^* > 2.64 > U$ for ALL closed convex shells $K_j \supseteq Q$** + uniform positive-thickness stability $\eta > 0$ (dual integer verifiers `2.64054830` / `2.64054831` + 4/4 mutation rejections).
 > - **[#1] [`companion-jones-junction-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-jones-junction-v1.0)** (72p / 29ch): Local variational geometry around Jones $U$ — **curved 4-component barriers strictly beat 4 straight segments at order $d^3$** by $\left(\frac{17}{36} + \frac{871\sqrt{3}}{432}\right)d^3 \approx 3.964389\,d^3$.
 > - **[#2] [`companion-microshards-trunks-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-microshards-trunks-v1.0)** (62p / 30ch twin monograph): Anti-fog / micro-shard condensation & connected-trunk theory — **pure atomless fog $\ge 4$**, **$H \ge 8 - 3L$** ($L > 8/3$ w/o full curves), universal $\varepsilon$-separation, **unrestricted single trunk $R + 0.88M \ge 1 + \sqrt{3}$**, and **interior two-trunk $R + 0.97M \ge U$**.
 > - **[#3] [`companion-boundary-blades-exterior-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-boundary-blades-exterior-v1.0)** (37p / 21ch): Boundary blades, eccentric circles & exterior-of-disk barriers — **exact thin-shell spectrum** ($2 + \operatorname{arsinh} 1$, $2 + 2\operatorname{arsinh} 1$, $4$) with **spontaneous chiral locking**, **any enclosing-disk exterior $> 2.76790 > U$**, $E_C(R) = \pi R + 2h + O(R^{-2})$, and **forced circumdisk interior mass $I > 0.00224$**.
@@ -36,14 +39,14 @@ Standard AI benchmarks saturate quickly and suffer from training-data contaminat
   $$U = \sqrt{2} + \frac{\sqrt{6}}{2} \approx 2.63895843$$
 - **Two Complementary Research Directions (Strictly Separated in This Repo):**
   1. **Primary Benchmark Track — From Below (Sections 2–3):** Push the **unrestricted** general lower bound $L_Q \ge L$ upward from $2.0$ toward $U$. Only this track scores on the `Barrier-Bench` leaderboard (`Latest` release).
-  2. **Companion Track — Reverse / Structural, Anti-Fog & Exterior Results (Section 4):** Culminating in the **complete resolution of the general convex-shell opaque set problem ($B^* > 2.64 > U$)**, alongside local variational theorems around $U$, micro-shard condensation & trunk+fog theorems, and exterior-of-disk / exterior-of-ellipse / unbounded half-strip obstructions.
+  2. **Companion Track — Reverse / Structural, Anti-Fog & Exterior Results (Section 4):** Culminating in the **complete resolution of the pure exterior barrier problem ($B \cap Q^\circ = \varnothing \implies \mathcal{H}^1(B) > 2.6431 > U$, plus $L + 6\,900\,000\,\varepsilon > 2.6431$)** and the **general convex-shell theorem ($B^* > 2.64 > U$)**, alongside local variational theorems around $U$ and micro-shard / trunk+fog condensation theory.
 
 ---
 
 ## 2. Main Leaderboard Rules & Scoring Scale (Primary Track: From Below)
 
 **Unconditional Main Leaderboard Rule:**  
-Only **100% self-contained, unconditional general lower bounds** for unrestricted planar sets $B \subset \mathbb{R}^2$ with an archived self-contained verification kit qualify for the main anchor. Results relying on external unformalized tables/preprints (such as Youcheng Wang's `2612.08927v1` or Tasso's `2511.12636` v2), restricted subclasses (interior-only, finite component counts, small-spacing local theorems around $U$, trunk + fog models, convex-shell / exterior barriers), or unbundled standalone logs are tracked separately in Sections 3, 4, and 6.
+Only **100% self-contained, unconditional general lower bounds** for unrestricted planar sets $B \subset \mathbb{R}^2$ with an archived self-contained verification kit qualify for the main anchor. Results relying on external unformalized tables/preprints (such as Youcheng Wang's `2612.08927v1` or Tasso's `2511.12636` v2), restricted subclasses (pure exterior, convex-shell, finite component counts, small-spacing local theorems around $U$, trunk + fog models), or unbundled standalone logs are tracked separately in Sections 3, 4, and 6.
 
 ### Logarithmic Difficulty Scale (`Astra = 100` Anchor)
 
@@ -94,36 +97,41 @@ Compared to `v0.8` (687p / 122ch, `L_Q ≥ 2.2134773484`), **`v0.9`** climbs thr
 | Track / Release | Direction & Scope | Headline Theorems | Status |
 |---|---|---|---|
 | **Primary Track (`Latest`)**<br>[`v0.9-astra-2.2227660006`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/v0.9-astra-2.2227660006) | **From Below** — Unrestricted planar sets $B \subset \mathbb{R}^2$ | $L_Q \ge 2.2227660006$ (724p / 124ch, `1.115T`-pair double-verified) | **`Astra = 100` Anchor** |
-| **🏆 Companion #6 (Flagship)**<br>[`companion-all-convex-shells-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-all-convex-shells-v1.0) | **ALL Closed Convex Shells $K_j \supseteq Q$** — Arbitrary shape, varying shells, unbounded overhangs & $o(1)$ free material | **Complete Resolution: $\liminf \mathcal{H}^1(B_j) > 2.64 > U$ ($B^* > 2.64$) & uniform positive-thickness stability $\exists \eta > 0$** (`3,657` nodes; Pass A `2.64054830` / Pass B `2.64054831` at `#2648`) | **34p / 24ch, 45/45 SHA-256 + Dual PASS + 4/4 Mutation Tests (`29 s`)** |
+| **🏆 Companion #7 (Flagship)**<br>[`companion-pure-exterior-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-pure-exterior-v1.0) | **ALL Pure Exterior Barriers $B \cap Q^\circ = \varnothing$** — No convex-shell assumption; covers all 4 lunes, non-convex multilayer shards, unbounded & purely unrectifiable sets | **Complete Resolution: $L + 6\,900\,000\,\varepsilon > 2.6431 > U$**; pure exterior $\mathcal{H}^1(B) > 2.6431$; mandatory interior mass $\varepsilon > 6.00 \times 10^{-10}$; simultaneous interior subset $\mathcal{H}^1(F) > 4 \times 10^{-10}$ at dist $> 1/20\,000$ from all $\partial K$ ($K \supseteq Q$) | **12p + 1p Note, 3 Independent Verifiers (`8.77M` & `8.65M` boxes, `20 s`)** |
+| **Companion #6**<br>[`companion-all-convex-shells-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-all-convex-shells-v1.0) | **ALL Closed Convex Shells $K_j \supseteq Q$** — Arbitrary shape, varying shells, unbounded overhangs & $o(1)$ free material | **$\liminf \mathcal{H}^1(B_j) > 2.64 > U$ ($B^* > 2.64$) & uniform positive-thickness stability $\exists \eta > 0$** (`3,657` nodes; Pass A `2.64054830` / Pass B `2.64054831` at `#2648`) | **34p / 24ch, 45/45 SHA-256 + Dual PASS + 4/4 Mutation Tests (`29 s`)** |
 | **Companion #1**<br>[`companion-jones-junction-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-jones-junction-v1.0) | **From Above** — Closed barriers inside $Q$, 4 separated pieces ($d \downarrow 0$) | $m_{\text{seg}}(d) - m_4(d) = \left(\frac{17}{36} + \frac{871\sqrt{3}}{432}\right)d^3 + O(d^4) \approx 3.964389\,d^3 > 0$; 2nd-arc onset $d_* \approx 0.0047601863\dots$ | **72p / 29ch, 11/11 local PASS** |
 | **Companion #2**<br>[`companion-microshards-trunks-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-microshards-trunks-v1.0) | **Anti-Fog / Micro-Shards & Trunks** — Varifold limits & trunk+fog models | Pure fog $L \ge 4$; $H \ge 8 - 3L$ ($L > 8/3$ w/o full curves); $\varepsilon$-separation; unrestricted single trunk $R + 0.88M \ge 1 + \sqrt{3}$; interior two-trunk $R + 0.97M \ge U$ | **62p / 30ch, 5/5 local PASS** |
 | **Companion #3**<br>[`companion-boundary-blades-exterior-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-boundary-blades-exterior-v1.0) | **Boundary Blades & Disk Exteriors** — Thin $\partial Q$ shells, eccentric circles & disk exteriors | Thin-shell spectrum $2 + \operatorname{arsinh} 1$, $2 + 2\operatorname{arsinh} 1$, $4$ + spontaneous chirality; any enclosing-disk exterior $> 2.76790$; $E_C(R) = \pi R + 2h + O(R^{-2})$; circumdisk interior mass $I > 0.00224$ | **37p / 21ch, 32/32 SHA-256 + 2/2 PASS** |
 | **Companion #4**<br>[`companion-convex-shells-ellipses-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-convex-shells-ellipses-v1.0) | **General Convex Shells & Ellipse Exteriors** — Arbitrary $K \supset Q$ & all enclosing ellipses | Exact 1-vector reduction $B(K,Q) = \min_V \int_{\partial K} |V_s|\,ds$; tangent-aligned min $= 3$; super-polynomial truncation $O_m(R^{-m})$; all ellipses double-verified: shell $> 2.91$, closed exterior $> 2.71 > U$ | **48p / 25ch, 39/39 SHA-256 + 5/5 PASS** |
 | **Companion #5**<br>[`companion-convex-chords-overhang-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-convex-chords-overhang-v1.0) | **Continuous `0.35` Trees & Unbounded Half-Strips** — 4-sided curves, width-1 strips & 6,614 polygons | All $Q \subset K \subset [-0.35, 1.35]^2$: $B \ge 2.64$ (`204,841` nodes); unbounded width-1 strip (multilayer shards) $> 2.7048$ (exact $= 2+\operatorname{arsinh} 1$ on 3 edges; 2 opposite strips $\ge 1+2\operatorname{arsinh} 1$); 6,614 polygons $\ge 2.84$ (`325.25M` constraints) | **36p / 24ch, 58/58 SHA-256 + 9/9 PASS** |
 
-### 🏆 Flagship Companion #6:《任意凸薄壳的统一下界》(34p / 24ch — Complete General Convex-Shell Resolution)
-1. **Unrestricted Varying-Shell Limit & Vector-Field Reduction (Ch. 1–6):** Starting from the contradiction assumption $L_0 \le 2.64$, discards $o(1)$ off-shell material (losing $o(1)$ line area via Besicovitch projection), extracts a local weak limit on a closed (possibly unbounded) convex limit hull $K \supseteq Q$ containing no full line, proves every ordinary chord has a responsible finite exit via Bang strip-flipping (Ch. 4) and infinite-ray limits (Ch. 3), and compresses arbitrary direction distributions at each point to a single measurable vector field $V_X$ ($|V_X| \le 1$, Ch. 5).
-2. **Coupled 6-Parameter Side-Mass & Midpoint-Height Bounds (Ch. 7–12):** Decomposes $\partial K$ into 4 disjoint open side arcs + 4 corner regions (`SW/SE/NW/NE`). Symmetry reduction ($m_1 \le m_0 \le 0.82$, $m_0 + m_1 > 0.7071$) proves Top and Right arcs can *never* be missing ($H_2, H_3 \in [0, \infty)$), while missing Bottom/Left arcs automatically force $m_2$ or $m_3 \ge 1$ and drop their secondary lower bound to `0`. Whenever a source point fails to cover the straight-across chord, the missed cone is connected and forces an angular-distance bound on the opposite side's total mass $M \ge D(\operatorname{arsinh} t_- + \operatorname{arsinh} t_+)$ — which **strengthens monotonically with height $D = 1 + h$**, constraining the source vector even for arbitrarily high bulges!
-3. **68-Window Joint Pricing, Dual Independent Integer Verification & Mutation Testing (Ch. 13–24):** Combines 14 primitive integer directions (68 open projection windows), exact corner de-duplication $\gamma_{ij} = \gamma_i + \gamma_j - 1$, 48-cell pointwise opposite-side pairing, and recursive 6D branch-and-bound (`3,657` nodes, `1,817` paid leaves, `12` empty leaves, max depth `32`, unbounded $H_2, H_3 = \infty$ handled symbolically):
-   - **Verifier A (`sailmain.cpp` + `sailgrid.hpp`, planar arrangement sweep, `-ftrapv`):** **`2.64054830`** (tightest at node `#2648`, `0` failures);
-   - **Verifier B (`sailclip.py` projective triangle clipping + `sailsecond.cpp` squared-norm bisection, `-ftrapv`):** **`2.64054831`** (`6,460` sectors, `1,869,993` bisections, same tightest node `#2648`);
-   - **Negative/Mutation Suite (`sailnegative.py`):** All 4 intentionally corrupted certificates rejected by both A and B (zeroing leaf `#2648` drops both readings identically back to `2.00000000`).
-4. **Uniform Positive-Thickness Corollary (Ch. 22):** Proves $\exists \eta > 0$ such that every barrier with $\mathcal{H}^1(B) \le 2.64$ leaves at least $\eta$ length strictly outside the $\eta$-neighborhood of $\partial K$ for *every* closed convex $K \supseteq Q$.
+### 🏆 Flagship Companion #7:《单位正方形的纯外部屏障严格长于 2.6431》(12p + 1p Explicit-$\eta$ Note)
+1. **Weighted Opposite-Side Projection-Gap Product Inequality (Lemma 2, pp. 4–5):** Parametrizing lines by opposite-edge intercepts $(s, t) \in (0,1)^2$, every exterior point $X = (x, 1+h) \in C_t$ has $h \ge 0$, forcing $\partial_t \pi_t(X) = \frac{h}{1+h} \in [0, 1)$ regardless of non-convexity, depth order, or infinitely many overlapping layers. Both cumulative gap functions $P(s, t), T(s, t)$ are jointly Lipschitz and monotone non-decreasing in *both* coordinates; Lipschitz Green's theorem yields $\alpha\gamma = \iint_\Omega ((P_*)_s(T_*)_t - (P_*)_t(T_*)_s)\,ds\,dt \le 3\varepsilon\|f\|_\infty\|g\|_\infty$ because the cross-term $-(P_*)_t(T_*)_s \le 0$ has the favorable sign everywhere!
+2. **Diagonal Weak-Side Coupling & Joint Strong-Side Pricing (Lemma 3 & §§6–8):** Generic-direction approximation of $n=(1,1)/\sqrt{2}$ simultaneously bounds weak-side orientation waste $\int_W (1-q_0)\,d\ell \le E$ and sub-diagonal length $\mathcal{H}^1(W \cap \{x+y\le d\}) \le kd + E$ (with every point of $\{0<x+y<1\}\setminus Q^\circ$ strictly inside $C_b \sqcup C_l$). Across `27` closed rectangles (`51` certificates, `881` windows, $n \le 23$ per strong side), each window independently forces the strong side via Lemma 2, and Eq. (10) jointly bounds all windows at the same point & unit tangent via $(v+\delta u)^2 - (u+\delta v)^2 = (v^2-u^2)(1-\delta^2) \ge 0$ and the `2049/2048` convexity factor.
+3. **Triple Independent Exact Verification (`20 s` total, zero patches):**
+   - **Main (`check.py` + `weak.py` + `strong.cpp`, `-ftrapv`, `5.96 s`):** `51` certs, `881` weak windows, `8,773,521` strong boxes, `27` regions (`10` bands); min rational **`1356841939097/513274500000 ≈ 2.643501555`**, tail `2.643106` — **`VERIFIED > 26431/10000`**;
+   - **Weak Cross-Check (`crosscheck.py`, `1.07 s`):** Independent integer/rational quadratic-root check passes all `881` windows + full square;
+   - **Strong Cross-Check (`transverse.py` + `transverse.cpp`, `-ftrapv`, `12.97 s`):** Independent midpoint-intercept coordinates $p = r_0 + z/2$ + trapezoid boundary splitting (`selftests PASS` + `8,654,111` boxes).
+4. **Explicit Simultaneous Interior-Depth Corollary (1-Page Note):** Rescaling Eq. (1) to $Q_d = [d, 1-d]^2$ ($d = 1/20\,000$) proves that for every barrier with $L \le 2.64 + 4\times 10^{-10}$, the **exact same interior subset** $F = B \cap Q_d^\circ$ has $\mathcal{H}^1(F) > 4 \times 10^{-10}$ and stays at distance $> 1/20\,000$ from **every** superset $\partial K$ ($K \supseteq Q$) simultaneously.
 
 ---
 
 ## 5. Downloads & Independent Verification
 
-### 🏆 Flagship Companion #6 (`companion-all-convex-shells-v1.0` — 29-Second Dual Replay)
+### 🏆 Flagship Companion #7 (`companion-pure-exterior-v1.0` — 20-Second Triple Replay)
 
-Attached under **Releases → `companion-all-convex-shells-v1.0`**:
-- `Uniform-Lower-Bound-for-All-Convex-Thin-Shells-34p-v1.0.pdf` (2.2 MiB, `sha256:14d7b90a…`)
-- `Uniform-Lower-Bound-for-All-Convex-Thin-Shells-34p-v1.0.html` (390 KiB, `sha256:63899ed7…`)
-- `Uniform-Lower-Bound-for-All-Convex-Thin-Shells-Verification-Kit-v1.0.zip` (1.5 MiB, `sha256:13f882b9…`)
+Attached under **Releases → `companion-pure-exterior-v1.0`**:
+- `Pure-Exterior-Barriers-Strict-Lower-Bound-2.6431-12p-v1.0.pdf` (2.1 MiB, `sha256:552135ac…`)
+- `Explicit-Eta-Corollary-Simultaneous-Interior-Distance-1p-v1.0.pdf` (375 KiB, `sha256:6305f405…`)
+- `Pure-Exterior-Barriers-Strict-Lower-Bound-2.6431-12p-v1.0.html` (124 KiB, `sha256:fefd1275…`)
+- `Pure-Exterior-Barriers-Strict-Lower-Bound-2.6431-Verification-Kit-v1.0.zip` (930 KiB, `sha256:9a204a81…`)
 
 ```bash
-unzip Uniform-Lower-Bound-for-All-Convex-Thin-Shells-Verification-Kit-v1.0.zip -d sail_kit
-cd sail_kit/sail && python3 replay.py   # Python 3.9+ stdlib + C++17 (-ftrapv); ~29 sec (45 SHA-256 + Pass A + Pass B + 4 mutation tests)
+unzip Pure-Exterior-Barriers-Strict-Lower-Bound-2.6431-Verification-Kit-v1.0.zip -d pure_ext
+cd pure_ext/exterior-square
+python3 -B check.py        # ~6 s: Python 3.9+ stdlib + C++17 (-ftrapv); 8,773,521 boxes
+python3 -B crosscheck.py   # ~1 s: independent weak-side quadratic-root audit
+python3 -B transverse.py   # ~13 s: independent midpoint-coordinate strong audit (8,654,111 boxes)
 ```
 
 ### Primary Track (`v0.9-astra-2.2227660006` — `Latest`)
@@ -149,21 +157,22 @@ cd barrier_v09 && shasum -a 256 -c SHA256SUMS
 python3 -IB reproduce.py continue-price   # certifies 2.2227660006
 ```
 
-### Companions #1–#5 Quick Verification Commands
-- **Companion #1 (`companion-jones-junction-v1.0`):** `cd jones_iris/iris && python3 replay.py --current` (`~1 min`)
-- **Companion #2 (`companion-microshards-trunks-v1.0`):** `cd forest_kit/forest && python3 replay.py` (`~16 sec`)
-- **Companion #3 (`companion-boundary-blades-exterior-v1.0`):** `cd wheel_kit/wheel && python3 replay.py` (`< 2 sec`)
-- **Companion #4 (`companion-convex-shells-ellipses-v1.0`):** `cd carriage_kit/carriage && python3 replay.py` (`~50 sec`)
+### Companions #1–#6 Quick Verification Commands
+- **Companion #6 (`companion-all-convex-shells-v1.0`):** `cd sail_kit/sail && python3 replay.py` (`~29 sec`)
 - **Companion #5 (`companion-convex-chords-overhang-v1.0`):** `cd loomb_kit/loomb && python3 replay.py` (`~3.5 min`, or `quick` `~2 sec`)
+- **Companion #4 (`companion-convex-shells-ellipses-v1.0`):** `cd carriage_kit/carriage && python3 replay.py` (`~50 sec`)
+- **Companion #3 (`companion-boundary-blades-exterior-v1.0`):** `cd wheel_kit/wheel && python3 replay.py` (`< 2 sec`)
+- **Companion #2 (`companion-microshards-trunks-v1.0`):** `cd forest_kit/forest && python3 replay.py` (`~16 sec`)
+- **Companion #1 (`companion-jones-junction-v1.0`):** `cd jones_iris/iris && python3 replay.py --current` (`~1 min`)
 
 ---
 
 ## 6. Roadmap & Citation
 
-- **✅ Solved Sub-Problem:** Complete uniform lower bound $B^* > 2.64 > U$ across **all** closed convex thin shells $K_j \supseteq Q$ (Companion #6, dual-verified in 29 s).
+- **✅ Solved Problem — Pure Exterior Barriers:** Complete resolution of the pure exterior barrier problem ($B \cap Q^\circ = \varnothing \implies \mathcal{H}^1(B) > 2.6431 > U$, plus $L + 6\,900\,000\,\varepsilon > 2.6431$ and explicit simultaneous interior-depth constant $\eta = 4 \times 10^{-10}$, Companion #7, triple-verified in 20 s), superseding the general convex-shell resolution (Companion #6, $B^* > 2.64 > U$).
 - **Primary Track — Gen-1 Finale (`A = 2.227` → `L_Q ≥ 2.2247292490`, Log Passed):** Both Pass 1 (`557.4B` pairs) & Pass 2 (`1.115T` pairs, depth 35, `0` failures) + `2,049` shift & `u428` angle checks passed ([full verification log](logs/full-plane-double-audit-2.2247292490.txt), `5,735 s`), closing `46.4%` of the gap from `v0.7` to `2.25`; promotion to `v0.10` / `Latest` awaits full monograph & kit archival.
 - **Primary Track — Gen-2 Ignition (Breaking `< 2.2473944968` → `2.30+`):** Active multi-sphere + projection-position pricing + Ch. 87/94 ordered-path & corner-window program.
-- **Next Structural Frontiers:** (1) Pure exterior barriers with arbitrary multilayer scattered fragments across all four lunes; (2) Strengthening micro-shard condensation ($H \ge 8 - 3L$) toward finite-component reduction; (3) **Lean 4** formalization (`Spec.lean` + `#print axioms`).
+- **Next Structural Frontiers:** (1) Uncapped single-arm & dual-arm multi-gap external stability of the Jones construction; (2) Strengthening micro-shard condensation ($H \ge 8 - 3L$) toward finite-component reduction; (3) **Lean 4** formalization (`Spec.lean` + `#print axioms`).
 
 ### How to Cite
 Use GitHub's **"Cite this repository"** button (powered by [`CITATION.cff`](CITATION.cff)) or cite the specific release tag and its exact SHA-256 verification kit.

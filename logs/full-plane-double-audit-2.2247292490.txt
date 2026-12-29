@@ -1,0 +1,308 @@
+$ /Users/lynn/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B -E -s -u horizon/layout.py horizon/plane.json /var/folders/q2/pwdfcvxd4hn7k04kttsnvh2w0000gn/T/tmpkebq79_g/layout.txt /var/folders/q2/pwdfcvxd4hn7k04kttsnvh2w0000gn/T/tmpkebq79_g/prices.bin
+meridian constant between 15109482927/10000000000 944342683/625000000 tested at 52 terms
+largest nu 400374469/500000000
+supported cubic sectors 51
+meridian constant between 15109482927/10000000000 944342683/625000000 tested at 52 terms
+largest nu 249001803/250000000
+supported cubic sectors 51
+meridian constant between 15109482927/10000000000 944342683/625000000 tested at 52 terms
+largest nu 24984693/25000000
+supported cubic sectors 45
+meridian constant between 15109482927/10000000000 944342683/625000000 tested at 52 terms
+largest nu 43339747/62500000
+supported cubic sectors 46
+meridian constant between 15109482927/10000000000 944342683/625000000 tested at 52 terms
+largest nu 4685209/5000000
+supported cubic sectors 48
+whole profiles, base and alternatives x 1e8 0 12851771 27495468 34809723 24843038
+angular triples 5984 direct minimum slack x 1e10 >= 4000051
+directions 52 separation above 1/1000, area allowance 7/10000000
+A 2227/1000 kappa times A x 1e10 >= 22243017676
+meridian constant between 15109482927/10000000000 944342683/625000000 tested at 52 terms
+largest nu 400374469/500000000
+supported cubic sectors 51
+meridian constant between 15109482927/10000000000 944342683/625000000 tested at 52 terms
+largest nu 249001803/250000000
+supported cubic sectors 51
+meridian constant between 15109482927/10000000000 944342683/625000000 tested at 52 terms
+largest nu 24984693/25000000
+supported cubic sectors 45
+meridian constant between 15109482927/10000000000 944342683/625000000 tested at 52 terms
+largest nu 43339747/62500000
+supported cubic sectors 46
+meridian constant between 15109482927/10000000000 944342683/625000000 tested at 52 terms
+largest nu 4685209/5000000
+supported cubic sectors 48
+whole profiles, base and alternatives x 1e8 0 12851771 27495468 34809723 24843038
+angular triples 5984 polarization minimum slack x 1e10 >= 4000050
+directions 52 separation above 1/1000, area allowance 7/10000000
+A 2227/1000 kappa times A x 1e10 >= 22243017676
+new vertex count 563
+no unresolved edges, 408 cuts, exterior vertices 1182
+mesh 6537 internal 5355 tail 1182 triangles 10484 denominator 74493619200
+integer price bytes 355441920
+elapsed seconds 19.952
+$ c++ -std=c++20 -O3 -pthread -DINNER_CELLS=16 horizon/verify.cpp -o /var/folders/q2/pwdfcvxd4hn7k04kttsnvh2w0000gn/T/tmpkebq79_g/verify
+elapsed seconds 1.301
+$ /var/folders/q2/pwdfcvxd4hn7k04kttsnvh2w0000gn/T/tmpkebq79_g/verify /var/folders/q2/pwdfcvxd4hn7k04kttsnvh2w0000gn/T/tmpkebq79_g/layout.txt /var/folders/q2/pwdfcvxd4hn7k04kttsnvh2w0000gn/T/tmpkebq79_g/prices.bin 4
+block 0 completed 64/1024
+block 0 completed 128/1024
+block 0 completed 192/1024
+block 0 completed 256/1024
+block 0 completed 320/1024
+block 0 completed 384/1024
+block 0 completed 448/1024
+block 0 completed 512/1024
+block 0 completed 576/1024
+block 0 completed 640/1024
+block 0 completed 704/1024
+block 0 completed 768/1024
+block 0 completed 832/1024
+block 0 completed 896/1024
+block 0 completed 960/1024
+block 0 completed 1024/1024
+block 1 completed 64/528
+block 1 completed 128/528
+block 1 completed 192/528
+block 1 completed 256/528
+block 1 completed 320/528
+block 1 completed 384/528
+block 1 completed 448/528
+block 1 completed 512/528
+block 1 completed 528/528
+block 2 completed 64/528
+block 2 completed 128/528
+block 2 completed 192/528
+block 2 completed 256/528
+block 2 completed 320/528
+block 2 completed 384/528
+block 2 completed 448/528
+block 2 completed 512/528
+block 2 completed 528/528
+block 3 completed 64/528
+block 3 completed 128/528
+block 3 completed 192/528
+block 3 completed 256/528
+block 3 completed 320/528
+block 3 completed 384/528
+block 3 completed 448/528
+block 3 completed 512/528
+block 3 completed 528/528
+block 4 completed 64/528
+block 4 completed 128/528
+block 4 completed 192/528
+block 4 completed 256/528
+block 4 completed 320/528
+block 4 completed 384/528
+block 4 completed 448/528
+block 4 completed 512/528
+block 4 completed 528/528
+block 5 completed 64/528
+block 5 completed 128/528
+block 5 completed 192/528
+block 5 completed 256/528
+block 5 completed 320/528
+block 5 completed 384/528
+block 5 completed 448/528
+block 5 completed 512/528
+block 5 completed 528/528
+block 6 completed 64/528
+block 6 completed 128/528
+block 6 completed 192/528
+block 6 completed 256/528
+block 6 completed 320/528
+block 6 completed 384/528
+block 6 completed 448/528
+block 6 completed 512/528
+block 6 completed 528/528
+group 3 initial 139361849344 simple 96431083861 separated 39811810766 detailed 6041130480 quadratic 4290922301 depth 33 failure 0 limit 0
+group 0 initial 69681111328 simple 57213713894 separated 11849441596 detailed 1469649573 quadratic 968041717 depth 31 failure 0 limit 0
+group 1 initial 69681111328 simple 53350693788 separated 15211657582 detailed 2166449020 quadratic 1543049677 depth 33 failure 0 limit 0
+group 2 initial 69681111328 simple 53640396641 separated 14984597406 detailed 1913399372 quadratic 1404543782 depth 33 failure 0 limit 0
+group 5 initial 69681111328 simple 42402418661 separated 24867415880 detailed 4405706447 quadratic 3210658772 depth 33 failure 0 limit 0
+group 6 initial 69681111328 simple 44481652690 separated 23582036124 detailed 3169390141 quadratic 2237660914 depth 33 failure 0 limit 0
+group 7 initial 69681111328 simple 41431463092 separated 26027917329 detailed 4407502040 quadratic 3095914779 depth 35 failure 0 limit 0
+TOTAL 557448517312
+PAIR CERTIFICATE VERIFIED
+elapsed seconds 1873.229
+$ c++ -std=c++20 -O3 -pthread -DINNER_CELLS=16 horizon/audit.cpp -o /var/folders/q2/pwdfcvxd4hn7k04kttsnvh2w0000gn/T/tmpkebq79_g/audit
+elapsed seconds 1.076
+$ /var/folders/q2/pwdfcvxd4hn7k04kttsnvh2w0000gn/T/tmpkebq79_g/audit /var/folders/q2/pwdfcvxd4hn7k04kttsnvh2w0000gn/T/tmpkebq79_g/layout.txt /var/folders/q2/pwdfcvxd4hn7k04kttsnvh2w0000gn/T/tmpkebq79_g/prices.bin 4
+audit 0 2/32
+audit 0 4/32
+audit 0 6/32
+audit 0 8/32
+audit 0 10/32
+audit 0 12/32
+audit 0 14/32
+audit 0 16/32
+audit 0 18/32
+audit 0 20/32
+audit 0 22/32
+audit 0 24/32
+audit 0 26/32
+audit 0 28/32
+audit 0 30/32
+audit 0 32/32
+audit 1 2/32
+audit 1 4/32
+audit 1 6/32
+audit 1 8/32
+audit 1 10/32
+audit 1 12/32
+audit 1 14/32
+audit 1 16/32
+audit 1 18/32
+audit 1 20/32
+audit 1 22/32
+audit 1 24/32
+audit 1 26/32
+audit 1 28/32
+audit 1 30/32
+audit 1 32/32
+audit 2 2/32
+audit 2 4/32
+audit 2 6/32
+audit 2 8/32
+audit 2 10/32
+audit 2 12/32
+audit 2 14/32
+audit 2 16/32
+audit 2 18/32
+audit 2 20/32
+audit 2 22/32
+audit 2 24/32
+audit 2 26/32
+audit 2 28/32
+audit 2 30/32
+audit 2 32/32
+audit 3 2/32
+audit 4 2/32
+audit 3 4/32
+audit 4 4/32
+audit 3 6/32
+audit 4 6/32
+audit 3 8/32
+audit 4 8/32
+audit 3 10/32
+audit 4 10/32
+audit 3 12/32
+audit 4 12/32
+audit 3 14/32
+audit 4 14/32
+audit 3 16/32
+audit 4 16/32
+audit 3 18/32
+audit 4 18/32
+audit 3 20/32
+audit 4 20/32
+audit 3 22/32
+audit 4 22/32
+audit 3 24/32
+audit 4 24/32
+audit 3 26/32
+audit 4 26/32
+audit 3 28/32
+audit 4 28/32
+audit 3 30/32
+audit 4 30/32
+audit 3 32/32
+audit 4 32/32
+audit 5 2/32
+audit 5 4/32
+audit 5 6/32
+audit 5 8/32
+audit 5 10/32
+audit 5 12/32
+audit 5 14/32
+audit 5 16/32
+audit 5 18/32
+audit 5 20/32
+audit 5 22/32
+audit 5 24/32
+audit 5 26/32
+audit 5 28/32
+audit 5 30/32
+audit 5 32/32
+audit 6 2/32
+audit 6 4/32
+audit 6 6/32
+audit 6 8/32
+audit 6 10/32
+audit 6 12/32
+audit 6 14/32
+audit 6 16/32
+audit 6 18/32
+audit 6 20/32
+audit 6 22/32
+audit 6 24/32
+audit 6 26/32
+audit 6 28/32
+audit 6 30/32
+audit 6 32/32
+audit 7 2/32
+audit 7 4/32
+audit 7 6/32
+audit 7 8/32
+audit 7 10/32
+audit 7 12/32
+audit 7 14/32
+audit 7 16/32
+audit 7 18/32
+audit 7 20/32
+audit 7 22/32
+audit 7 24/32
+audit 7 26/32
+audit 7 28/32
+audit 7 30/32
+audit 7 32/32
+isometry 0 pairs 139361849344 simple 114519478463 separated 21010960748 visited 7144979107 covariance 5290494483 depth 31 failed 0
+isometry 1 pairs 139361849344 simple 106748401373 separated 27450399236 visited 8601342609 covariance 6659455552 depth 33 failed 0
+isometry 2 pairs 139361849344 simple 107347808562 separated 26965073407 visited 8043173106 covariance 6352004282 depth 33 failed 0
+isometry 3 pairs 139361849344 simple 96486832981 separated 36540413947 visited 10402157259 covariance 8051399999 depth 33 failed 0
+isometry 4 pairs 139361849344 simple 96486799740 separated 36540413947 visited 10402030747 covariance 8051369984 depth 33 failed 0
+isometry 5 pairs 139361849344 simple 84853973618 separated 46300738005 visited 13120630823 covariance 10243579038 depth 34 failed 0
+isometry 6 pairs 139361849344 simple 88998633506 separated 43285315362 visited 10930532351 covariance 8674972867 depth 33 failed 0
+isometry 7 pairs 139361849344 simple 82901105335 separated 48062194404 visited 13588380349 covariance 10536901487 depth 35 failed 0
+TOTAL 1114894794752
+SECOND PASS VERIFIED
+elapsed seconds 3683.45
+$ c++ -std=c++20 -O3 -pthread -ftrapv horizon/radius.cpp -o /var/folders/q2/pwdfcvxd4hn7k04kttsnvh2w0000gn/T/tmpkebq79_g/radius
+elapsed seconds 1.037
+$ /var/folders/q2/pwdfcvxd4hn7k04kttsnvh2w0000gn/T/tmpkebq79_g/radius /var/folders/q2/pwdfcvxd4hn7k04kttsnvh2w0000gn/T/tmpkebq79_g/layout.txt /var/folders/q2/pwdfcvxd4hn7k04kttsnvh2w0000gn/T/tmpkebq79_g/prices.bin split horizon/translate.txt
+elapsed seconds 2.742
+$ c++ -std=c++20 -O3 -pthread -ftrapv horizon/shiftaudit.cpp -o /var/folders/q2/pwdfcvxd4hn7k04kttsnvh2w0000gn/T/tmpkebq79_g/shiftaudit
+elapsed seconds 0.815
+$ /var/folders/q2/pwdfcvxd4hn7k04kttsnvh2w0000gn/T/tmpkebq79_g/shiftaudit /var/folders/q2/pwdfcvxd4hn7k04kttsnvh2w0000gn/T/tmpkebq79_g/layout.txt /var/folders/q2/pwdfcvxd4hn7k04kttsnvh2w0000gn/T/tmpkebq79_g/prices.bin horizon/translate.txt
+elapsed seconds 7.596
+ALL 2049 ENTRIES AGREE
+$ /Users/lynn/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B -E -s -u refined/refine.py horizon/plane.json /var/folders/q2/pwdfcvxd4hn7k04kttsnvh2w0000gn/T/tmpkebq79_g/caps.txt refined/u428.json
+joint scale, d before and after 3177793/100000000 1780276276601/55675000000000
+tagged shifts, 1024 directional and 1024 joint coefficients
+increase 428000 billionths, initial margin 0 units, new A 556857/250000 kappa times new A x 1e10 >= 22247292490
+angular subdivision 1024
+A degree 3 uniform intervals 1 minimum Bernstein coefficient 17/20
+-B degree 4 uniform intervals 1 minimum Bernstein coefficient 83/40
+e degree 8 uniform intervals 1 minimum Bernstein coefficient 1/8
+R degree 14 uniform intervals 2 minimum Bernstein coefficient 23517747/1638400000
+SHARP PEAK INEQUALITY VERIFIED
+largest nu 386288777/500000000
+supported cubic sectors 777
+largest nu 102761347/125000000
+supported cubic sectors 788
+largest nu 805117169/1000000000
+supported cubic sectors 873
+whole profiles, base and alternatives x 1e8 13702206 23672089 62625705
+angular triples 5984 direct minimum slack x 1e10 >= 294719
+largest nu 386288777/500000000
+supported cubic sectors 777
+largest nu 102761347/125000000
+supported cubic sectors 788
+largest nu 805117169/1000000000
+supported cubic sectors 873
+whole profiles, base and alternatives x 1e8 13702206 23672089 62625705
+angular triples 5984 polarization minimum slack x 1e10 >= 294709
+NEW BASE VERIFIED 428000
+ALL NEW ANGULAR CHECKS PASSED 428000
+elapsed seconds 143.448
+FINISHED all elapsed 5734.654

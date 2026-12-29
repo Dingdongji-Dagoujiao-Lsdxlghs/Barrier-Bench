@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: "Barrier-Bench: Measuring Absolute AI Research Capability via the Unit-Square Opaque Set Problem"
+message: "If you use these verified lower bounds, structural theorems, or exact integer verification kits in your research, please cite this repository."
+type: software
+authors:
+  - name: "Lynn (Dingdongji-Dagoujiao-Lsdxlghs)"
+    alias: "Dingdongji-Dagoujiao-Lsdxlghs"
+  - name: "Astra (AI Research Collaborator)"
+repository-code: "https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench"
+url: "https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench"
+version: "v0.9 + companion-all-convex-shells-v1.0"
+date-released: "2026-12-29"
+keywords:
+  - opaque set
+  - unit square barrier problem
+  - discrete geometry
+  - convex geometry
+  - computer-assisted proof
+  - exact integer verification
+  - AI mathematical research
+abstract: >-
+  Barrier-Bench evaluates autonomous AI mathematical research on the century-old
+  unit-square opaque set (barrier) problem. The repository provides: (1) the
+  unconditional full-plane lower bound L_Q >= 2.2227660006 (v0.9, 724p/124ch,
+  1.115T-pair double-verified; Gen-1 finale log at 2.2247292490), and (2) six
+  independent companion monographs culminating in a complete dual-verified
+  computer-assisted resolution of the general convex-shell opaque set problem
+  (B* > 2.64 > U = sqrt(2) + sqrt(6)/2 for arbitrary closed convex sets K >= Q,
+  including varying shells, unbounded overhangs, and vanishing free material).

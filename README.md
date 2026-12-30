@@ -17,13 +17,16 @@
 >    $$L + 6\,900\,000\,\mathcal{H}^1(B \cap Q^\circ) > 2.6431 > U$$
 >    - Triple-verified in **`20 s`** (`8,773,521` & `8,654,111` boxes, `-ftrapv`), plus an explicit simultaneous interior-depth constant $\eta = 4 \times 10^{-10}$ (distance $> 1/20\,000$ from every superset $\partial K$ simultaneously).
 >
-> **Honest Scope:** Both proofs are computer-assisted research manuscripts whose finite inequalities are independently integer-verified while their continuous analytic reductions await formal human peer review. They completely eliminate the entire pure-exterior class, whereas the unrestricted full-plane Jones conjecture $L_Q = U$ (allowing strictly positive interior length) remains open.
+> **Sister-Problem World Record ([`companion-equilateral-triangle-1.600-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-equilateral-triangle-1.600-v1.0), 42p + 30p):** Unconditional full-plane lower bound for the unit-side equilateral triangle pushed past `1.60` to **`b_△ ≥ 1.600036960`** (vs. `1.54` prior preprint; dual `-ftrapv` C++17 verified across `586.9M` / `1.174B` pairs = `2.095B` nodes + `11/11` negative controls), paired with a **6-way equivalence theorem** linking any triangle improvement directly to linear-scale savings at the unit-square Jones 3-way junction!
+>
+> **Honest Scope:** All monographs are computer-assisted research manuscripts whose finite inequalities are independently integer-verified while their continuous analytic reductions await formal human peer review. The unrestricted full-plane unit-square Jones conjecture $L_Q = U$ (allowing strictly positive interior length) remains open.
 
 ---
 
 > **Main Benchmark Track (`v0.9`, 724-Page / 124-Chapter Edition + 119-Page Excerpt, Ongoing):** The **Astra = 100** unconditional self-contained 2D main anchor stands at **`L_Q ≥ 2.2227660006`** (563 verified files, 3D unit-cube slice transfer **`≥ 3.22330063900144`**), powered by a full-plane `A = 2.225` 32-tangent / 24-direction spatial certificate double-verified across **`557,448,517,312`** (Pass 1) and **`1,114,894,794,752`** (Pass 2, 1.115 trillion) starting region pairs. *(Gen-1 finale `A = 2.227` double pass has completed at **`L_Q ≥ 2.2247292490`** — see [audit log](logs/full-plane-double-audit-2.2247292490.txt) and Section 6; `v0.9` remains `Latest` until the full `2.2247292490` monograph & kit are archived.)* A machine-checked **Lean 4** verification harness (`Spec.lean` + `#print axioms`) is planned as work in progress.
 >
-> **Companion Structural Track (Section 4 — Strictly Separated from `Astra = 100`):** Eight independent peer-reviewable companion monographs exploring the problem **from the opposite / structural direction** (never altering the unconditional full-plane anchor `v0.9`):
+> **Companion Structural Track (Section 4 — Strictly Separated from `Astra = 100`):** Nine independent peer-reviewable companion releases exploring the problem **from the opposite / structural direction and sister shapes** (never altering the unconditional unit-square anchor `v0.9`):
+> - **[🏆 Sister SOTA / #9] [`companion-equilateral-triangle-1.600-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-equilateral-triangle-1.600-v1.0)** (42p `hightri/` + 30p `tripod/`): **Unconditional unit-side equilateral triangle record `b_△ ≥ 1.600036960`** (vs. `1.54` preprint; sharp non-convex angular theorem + general polygon cubic bound $2d^2 + \frac{4}{3}d^3$ for the square; dual `-ftrapv` C++17 verified across `687.4M` & `2.095B` nodes + `11/11` controls) **+ 6-way equivalence with linear savings at the Jones 3-way junction** (`38/38` SHA-256 + `75` arrangements / `110` failure checks).
 > - **[🏆 Flagship / #8] [`companion-pure-exterior-2.6671-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-pure-exterior-2.6671-v1.0)** (45p / 40ch, `sill/`): **Independent Second Proof Breaking `8/3` — $L_{\mathrm{ext}} > 2.6671 > 8/3 > U$**, mandatory interior length **`> 0.000033426747`** (6 depths up to `0.005`), leaked line measure **`> 0.000037`**, and **multi-hole $1/D$ sharing law (`38.2η`, two unit holes at $10^4$: `> 5.2937`)** (`26,304` projective cells, `11,097` leaves, dual `-ftrapv` C++17 + `8/8` mutation rejections).
 > - **[🏆 Flagship / #7] [`companion-pure-exterior-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-pure-exterior-v1.0)** (12p + 1p explicit-$\eta$ note): **First Complete Resolution (Green's Theorem Engine) — $L + 6\,900\,000\,\varepsilon > 2.6431 > U$**, explicit simultaneous interior-depth constant $\eta = 4 \times 10^{-10}$ (distance $> 1/20\,000$ from all $\partial K$ simultaneously; triple-verified in `20 s`).
 > - **[#6] [`companion-all-convex-shells-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-all-convex-shells-v1.0)** (34p / 24ch): **Uniform lower bound $B^* > 2.64 > U$ for ALL closed convex shells $K_j \supseteq Q$** + positive-thickness stability $\eta > 0$ (dual integer verifiers `2.64054830` / `2.64054831` + 4/4 mutation rejections).
@@ -47,14 +50,14 @@ Standard AI benchmarks saturate quickly and suffer from training-data contaminat
   $$U = \sqrt{2} + \frac{\sqrt{6}}{2} \approx 2.63895843$$
 - **Two Complementary Research Directions (Strictly Separated in This Repo):**
   1. **Primary Benchmark Track — From Below (Sections 2–3):** Push the **unrestricted** general lower bound $L_Q \ge L$ upward from $2.0$ toward $U$. Only this track scores on the `Barrier-Bench` leaderboard (`Latest` release).
-  2. **Companion Track — Reverse / Structural, Anti-Fog & Exterior Results (Section 4):** Culminating in **two independent resolutions of the pure exterior barrier problem ($L_{\mathrm{ext}} > 2.6671 > 8/3 > U$ and $L + 6\,900\,000\,\varepsilon > 2.6431$)**, mandatory interior length `> 0.000033426747`, multi-hole $1/D$ sharing, general convex shells ($B^* > 2.64$), local variational theorems around $U$, and micro-shard / trunk+fog condensation theory.
+  2. **Companion Track — Reverse / Structural, Exterior & Sister-Shape Results (Section 4):** Culminating in **two independent resolutions of the pure exterior barrier problem ($L_{\mathrm{ext}} > 2.6671 > 8/3 > U$ and $L + 6\,900\,000\,\varepsilon > 2.6431$)** and the **unconditional equilateral-triangle record ($b_\triangle \ge 1.600036960$) + 6-way Jones-junction equivalence**, alongside general convex shells ($B^* > 2.64$), local variational theorems around $U$, and micro-shard / trunk+fog condensation theory.
 
 ---
 
 ## 2. Main Leaderboard Rules & Scoring Scale (Primary Track: From Below)
 
 **Unconditional Main Leaderboard Rule:**  
-Only **100% self-contained, unconditional general lower bounds** for unrestricted planar sets $B \subset \mathbb{R}^2$ with an archived self-contained verification kit qualify for the main anchor. Results relying on external unformalized tables/preprints (such as Youcheng Wang's `2612.08927v1` or Tasso's `2511.12636` v2), restricted subclasses (pure exterior, convex-shell, finite component counts, small-spacing local theorems around $U$, trunk + fog models), or unbundled standalone logs are tracked separately in Sections 3, 4, and 6.
+Only **100% self-contained, unconditional general lower bounds** for unrestricted planar sets $B \subset \mathbb{R}^2$ on the unit square with an archived self-contained verification kit qualify for the main anchor. Results relying on external unformalized tables/preprints (such as Youcheng Wang's `2612.08927v1` or Tasso's `2511.12636` v2), restricted subclasses (pure exterior, convex-shell, finite component counts, small-spacing local theorems around $U$, trunk + fog models), sister shapes (equilateral triangle), or unbundled standalone logs are tracked separately in Sections 3, 4, and 6.
 
 ### Logarithmic Difficulty Scale (`Astra = 100` Anchor)
 
@@ -97,14 +100,15 @@ Compared to `v0.8` (687p / 122ch, `L_Q ≥ 2.2134773484`), **`v0.9`** climbs thr
 
 ---
 
-## 4. Companion Track (Reverse-Direction & Structural Monographs)
+## 4. Companion Track (Reverse-Direction, Structural & Sister-Shape Monographs)
 
 > **Strict Track Separation — Do Not Confuse with the Main Leaderboard:**  
-> Companion monographs below study the **reverse / structural side** of the unit-square barrier problem. **They do NOT modify the unconditional full-plane lower bound $L_Q \ge 2.2227660006$ or the `Barrier-Bench` main leaderboard (`Astra = 100`, `Latest` = `v0.9-astra-2.2227660006`).**
+> Companion monographs below study the **reverse / structural side** of the unit-square barrier problem and the **sister equilateral-triangle problem**. **They do NOT modify the unconditional full-plane unit-square lower bound $L_Q \ge 2.2227660006$ or the `Barrier-Bench` main leaderboard (`Astra = 100`, `Latest` = `v0.9-astra-2.2227660006`).**
 
 | Track / Release | Direction & Scope | Headline Theorems | Status |
 |---|---|---|---|
-| **Primary Track (`Latest`)**<br>[`v0.9-astra-2.2227660006`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/v0.9-astra-2.2227660006) | **From Below** — Unrestricted planar sets $B \subset \mathbb{R}^2$ | $L_Q \ge 2.2227660006$ (724p / 124ch, `1.115T`-pair double-verified) | **`Astra = 100` Anchor** |
+| **Primary Track (`Latest`)**<br>[`v0.9-astra-2.2227660006`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/v0.9-astra-2.2227660006) | **From Below** — Unrestricted planar sets $B \subset \mathbb{R}^2$ on $Q$ | $L_Q \ge 2.2227660006$ (724p / 124ch, `1.115T`-pair double-verified) | **`Astra = 100` Anchor** |
+| **🏆 Companion #9 (Sister SOTA + Equivalence)**<br>[`companion-equilateral-triangle-1.600-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-equilateral-triangle-1.600-v1.0) | **Unrestricted Equilateral Triangle + Jones 3-Way Junction** — Full-plane triangle record & 6-way equivalence | **`b_△ ≥ 1.600036960`** (vs. `1.54` preprint; sharp non-convex angular extremal + square cubic bound $2d^2+\frac{4}{3}d^3$ + clipped tripod $\ge 2.771345 r$); **6-way equivalence: any triangle beats Steiner tree $\iff$ linear savings at Jones junction** + conditional $G \le \frac{9\sqrt{3}}{2}r^2 + O(r^3)$ | **42p + 30p, 53+38 SHA-256 + Dual `-ftrapv` (`687.4M` & `2.095B` nodes, `245 s`) + `11/11` & `110/110` Controls** |
 | **🏆 Companion #8 (Flagship Record)**<br>[`companion-pure-exterior-2.6671-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-pure-exterior-2.6671-v1.0) | **ALL Pure Exterior Barriers $B \cap Q^\circ = \varnothing$ (Proof II — Projective Checkerboard)** — Arbitrary non-convex multilayer shards, leakage, 6 interior depths & multi-hole sharing | **$L_{\mathrm{ext}} > 2.6671 > 8/3 > U$**; mandatory interior length **`> 0.000033426747`** (6 depths up to `0.005`, empty square $< 0.989423$); leaked measure **`M > 0.000037`**; multi-hole sharing **`106η` / `38.2η`** (two unit holes at $10^4$: **`> 5.2937`**) | **45p / 40ch, 55/55 SHA-256 + Dual `-ftrapv` C++17 (`2.667169689` / `2.667170011`) + `8/8` Mutation Tests (`~101 s`)** |
 | **🏆 Companion #7 (Flagship)**<br>[`companion-pure-exterior-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-pure-exterior-v1.0) | **ALL Pure Exterior Barriers $B \cap Q^\circ = \varnothing$ (Proof I — Lipschitz Green's Theorem)** — Independent short proof + explicit simultaneous interior depth | **$L + 6\,900\,000\,\varepsilon > 2.6431 > U$**; pure exterior $\mathcal{H}^1(B) > 2.6431$; mandatory interior mass $\varepsilon > 6.00 \times 10^{-10}$; simultaneous interior subset $\mathcal{H}^1(F) > 4 \times 10^{-10}$ at dist $> 1/20\,000$ from all $\partial K$ ($K \supseteq Q$) | **12p + 1p Note, 3 Independent Verifiers (`8.77M` & `8.65M` boxes, `20 s`)** |
 | **Companion #6**<br>[`companion-all-convex-shells-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-all-convex-shells-v1.0) | **ALL Closed Convex Shells $K_j \supseteq Q$** — Arbitrary shape, varying shells, unbounded overhangs & $o(1)$ free material | **$\liminf \mathcal{H}^1(B_j) > 2.64 > U$ ($B^* > 2.64$) & uniform positive-thickness stability $\exists \eta > 0$** (`3,657` nodes; Pass A `2.64054830` / Pass B `2.64054831` at `#2648`) | **34p / 24ch, 45/45 SHA-256 + Dual PASS + 4/4 Mutation Tests (`29 s`)** |
@@ -114,14 +118,27 @@ Compared to `v0.8` (687p / 122ch, `L_Q ≥ 2.2134773484`), **`v0.9`** climbs thr
 | **Companion #4**<br>[`companion-convex-shells-ellipses-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-convex-shells-ellipses-v1.0) | **General Convex Shells & Ellipse Exteriors** — Arbitrary $K \supset Q$ & all enclosing ellipses | Exact 1-vector reduction $B(K,Q) = \min_V \int_{\partial K} |V_s|\,ds$; tangent-aligned min $= 3$; super-polynomial truncation $O_m(R^{-m})$; all ellipses double-verified: shell $> 2.91$, closed exterior $> 2.71 > U$ | **48p / 25ch, 39/39 SHA-256 + 5/5 PASS** |
 | **Companion #5**<br>[`companion-convex-chords-overhang-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-convex-chords-overhang-v1.0) | **Continuous `0.35` Trees & Unbounded Half-Strips** — 4-sided curves, width-1 strips & 6,614 polygons | All $Q \subset K \subset [-0.35, 1.35]^2$: $B \ge 2.64$ (`204,841` nodes); unbounded width-1 strip (multilayer shards) $> 2.7048$ (exact $= 2+\operatorname{arsinh} 1$ on 3 edges; 2 opposite strips $\ge 1+2\operatorname{arsinh} 1$); 6,614 polygons $\ge 2.84$ (`325.25M` constraints) | **36p / 24ch, 58/58 SHA-256 + 9/9 PASS** |
 
-### 🏆 Flagship Companion #8:《方孔里的光与外部屏障》(45p / 40ch — `L_ext > 2.6671 > 8/3`)
-1. **Combinatorial Checkerboard Fixed-Point Theorem & Monotone-Graph Selection (Ch. 4–7):** Proves $D \ge (m - A)(n - C)$ on exit grids via Knaster–Tarski monotone iteration, then extracts continuous non-increasing graphs $t = T(s)$ via Helly selection + reverse Fatou where both difference terms in $\Delta x - k_1 \Delta h$ carry the exact same sign for opposite and adjacent edges.
-2. **Dual-Scale Pricing & Projective Exterior Arrangement (Ch. 8–17):** Combines unweighted ($\omega = 1$) and slope-normalized ($\omega = q(s)$) path obligations across `26,304` projectively compactified exterior cells (`207` lines, `841,728` marks with a `32`-vector tangent 64-gon) and `11,096` branches / `11,097` leaves. Independently verified by **`sill_a.cpp`** (`2.667169689`) and **`sill_b.cpp`** (`2.667170011`, Euler characteristic `6576 + 5208 = 1 + 11783`), both at leaf `#1,156`, with `8/8` damaged-record rejections and `≤ 0.977597196` remote-cell cap ($R \ge 12$).
-3. **Leaked Line Measure, Six Interior Depths & Multi-Hole $1/D$ Sharing (Ch. 18–39):** Rotating an inscribed square over $|\theta| \le 0.00288$ across `48` separated normal arcs yields $M > 0.000037$ for pure exterior $O \le U$; forcing interior length $I_0 > 0.000033426747$ (and 5 deeper thresholds through $h = 0.005$); and pre-excluding dangerous angles touching neighbor `12 a_i` disks proves $L \ge \frac{2.6671\,A}{1 + 38.2\,\eta}$ for separated finite/countable square holes (two unit holes at $D = 10\,000$: $L > 5.2937$).
-
 ---
 
 ## 5. Downloads & Independent Verification
+
+### 🏆 Companion #9 (`companion-equilateral-triangle-1.600-v1.0` — `b_△ ≥ 1.600036960` + Jones Junction Equivalence)
+
+Attached under **Releases → `companion-equilateral-triangle-1.600-v1.0`**:
+- `Equilateral-Triangle-Barrier-1.600036960-42p-v1.0.pdf` (2.6 MiB, `sha256:015d1e52…`)
+- `Equilateral-Triangle-Barrier-1.600036960-42p-v1.0.html` (393 KiB, `sha256:34c74064…`)
+- `Equilateral-Triangle-Barrier-1.600036960-Verification-Kit-v1.0.zip` (3.1 MiB, `sha256:2fe8626c…`)
+- `Triangle-Jones-Junction-Equivalence-30p-v1.0.pdf` (2.6 MiB, `sha256:c32ed48d…`)
+- `Triangle-Jones-Junction-Equivalence-30p-v1.0.html` (215 KiB, `sha256:5d8da5db…`)
+- `Triangle-Jones-Junction-Equivalence-Verification-Kit-v1.0.zip` (1.3 MiB, `sha256:728120f1…`)
+
+```bash
+unzip Equilateral-Triangle-Barrier-1.600036960-Verification-Kit-v1.0.zip -d tri_kit
+cd tri_kit/hightri && python3 replay.py --jobs 5   # 53 SHA-256 + validate + 11 controls + 586.9M primary + 2.095B variance (~4 min)
+
+unzip Triangle-Jones-Junction-Equivalence-Verification-Kit-v1.0.zip -d tripod_kit
+cd tripod_kit/tripod && python3 replay.py          # 38 SHA-256 + 75 arrangements + 110 negative controls (< 1 s)
+```
 
 ### 🏆 Flagship Companion #8 (`companion-pure-exterior-2.6671-v1.0` — `L_ext > 2.6671 > 8/3`)
 
@@ -132,20 +149,7 @@ Attached under **Releases → `companion-pure-exterior-2.6671-v1.0`**:
 
 ```bash
 unzip Pure-Exterior-Barriers-Hollow-Square-2.6671-Verification-Kit-v1.0.zip -d sill_kit
-cd sill_kit/sill && python3 replay.py   # Python 3.11+ stdlib + C++17 (-ftrapv); ~100 s (55 SHA-256 + sill_a + sill_b + 8/8 mutations + sill_cost)
-```
-
-### 🏆 Flagship Companion #7 (`companion-pure-exterior-v1.0` — 20-Second Green's-Theorem Proof)
-
-Attached under **Releases → `companion-pure-exterior-v1.0`**:
-- `Pure-Exterior-Barriers-Strict-Lower-Bound-2.6431-12p-v1.0.pdf` (2.1 MiB, `sha256:552135ac…`)
-- `Explicit-Eta-Corollary-Simultaneous-Interior-Distance-1p-v1.0.pdf` (375 KiB, `sha256:6305f405…`)
-- `Pure-Exterior-Barriers-Strict-Lower-Bound-2.6431-12p-v1.0.html` (124 KiB, `sha256:fefd1275…`)
-- `Pure-Exterior-Barriers-Strict-Lower-Bound-2.6431-Verification-Kit-v1.0.zip` (930 KiB, `sha256:9a204a81…`)
-
-```bash
-unzip Pure-Exterior-Barriers-Strict-Lower-Bound-2.6431-Verification-Kit-v1.0.zip -d pure_ext
-cd pure_ext/exterior-square && python3 -B check.py && python3 -B crosscheck.py && python3 -B transverse.py
+cd sill_kit/sill && python3 replay.py   # Python 3.11+ stdlib + C++17 (-ftrapv); ~100 s
 ```
 
 ### Primary Track (`v0.9-astra-2.2227660006` — `Latest`)
@@ -171,7 +175,8 @@ cd barrier_v09 && shasum -a 256 -c SHA256SUMS
 python3 -IB reproduce.py continue-price   # certifies 2.2227660006
 ```
 
-### Companions #1–#6 Quick Verification Commands
+### Companions #1–#7 Quick Verification Commands
+- **Companion #7 (`companion-pure-exterior-v1.0`):** `cd pure_ext/exterior-square && python3 -B check.py && python3 -B crosscheck.py && python3 -B transverse.py` (`~20 sec`)
 - **Companion #6 (`companion-all-convex-shells-v1.0`):** `cd sail_kit/sail && python3 replay.py` (`~29 sec`)
 - **Companion #5 (`companion-convex-chords-overhang-v1.0`):** `cd loomb_kit/loomb && python3 replay.py` (`~3.5 min`, or `quick` `~2 sec`)
 - **Companion #4 (`companion-convex-shells-ellipses-v1.0`):** `cd carriage_kit/carriage && python3 replay.py` (`~50 sec`)
@@ -183,10 +188,11 @@ python3 -IB reproduce.py continue-price   # certifies 2.2227660006
 
 ## 6. Roadmap & Citation
 
-- **✅ Solved Problem — Pure Exterior Barriers (Two Independent Proofs):** Both Companion #7 (Green's theorem, `> 2.6431`, 12p + explicit $\eta = 4\times 10^{-10}$) and Companion #8 (projective checkerboard, **`> 2.6671 > 8/3`**, 45p, interior length `> 0.000033426747`, leaked measure `> 0.000037`, multi-hole `38.2η`) independently and unconditionally eliminate every pure exterior barrier.
-- **Primary Track — Gen-1 Finale (`A = 2.227` → `L_Q ≥ 2.2247292490`, Log Passed):** Both Pass 1 (`557.4B` pairs) & Pass 2 (`1.115T` pairs, depth 35, `0` failures) + `2,049` shift & `u428` angle checks passed ([full verification log](logs/full-plane-double-audit-2.2247292490.txt), `5,735 s`), closing `46.4%` of the gap from `v0.7` to `2.25`; promotion to `v0.10` / `Latest` awaits full monograph & kit archival.
+- **✅ Solved Problem — Pure Exterior Barriers (Two Independent Proofs):** Companion #7 (Green's theorem, `> 2.6431`, 12p + explicit $\eta = 4\times 10^{-10}$) and Companion #8 (projective checkerboard, **`> 2.6671 > 8/3`**, 45p, interior length `> 0.000033426747`, leaked measure `> 0.000037`, multi-hole `38.2η`).
+- **✅ Sister-Problem Record & Equivalence:** Companion #9 pushes the unconditional full-plane equilateral triangle bound to **`b_△ ≥ 1.600036960`** (`2.095B` nodes dual-verified) and proves 6-way equivalence with linear savings at the Jones 3-way junction.
+- **Primary Track — Gen-1 Finale (`A = 2.227` → `L_Q ≥ 2.2247292490`, Log Passed):** Both Pass 1 (`557.4B` pairs) & Pass 2 (`1.115T` pairs, depth 35, `0` failures) + `2,049` shift & `u428` angle checks passed ([full verification log](logs/full-plane-double-audit-2.2247292490.txt), `5,735 s`); promotion to `v0.10` / `Latest` awaits full monograph & kit archival.
 - **Primary Track — Gen-2 Ignition (Breaking `< 2.2473944968` → `2.30+`):** Active multi-sphere + projection-position pricing + Ch. 87/94 ordered-path & corner-window program.
-- **Next Verification & Archival Queue:** (1) Equilateral triangle unconditional world record (`b_△ ≥ 1.600036960`) & Jones-junction equivalence; (2) Jones `6.4°` rigidity + uncapped single/dual-arm external stability + fractional-fog vs integer-intersection separation; (3) **Lean 4** formalization (`Spec.lean` + `#print axioms`).
+- **Next Verification & Archival Queue:** (1) Jones `6.4°` rigidity + uncapped single/dual-arm external stability + fractional-fog vs integer-intersection separation; (2) **Lean 4** formalization (`Spec.lean` + `#print axioms`).
 
 ### How to Cite
 Use GitHub's **"Cite this repository"** button (powered by [`CITATION.cff`](CITATION.cff)) or cite the specific release tag and its exact SHA-256 verification kit.

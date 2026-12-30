@@ -8,7 +8,7 @@ authors:
   - name: "Astra (AI Research Collaborator)"
 repository-code: "https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench"
 url: "https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench"
-version: "v0.11 + companion-five-rotating-support-lines-v1.0 + companion-two-components-jones-equality-v2.0"
+version: "v0.11 + companion-two-components-jones-equality-v2.0 + companion-price-of-four-corners-v1.0"
 date-released: "2026-12-30"
 keywords:
   - opaque set

@@ -8,11 +8,12 @@ authors:
   - name: "Astra (AI Research Collaborator)"
 repository-code: "https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench"
 url: "https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench"
-version: "v0.9 + companion-pure-exterior-2.6671-v1.0"
+version: "v0.9 + companion-equilateral-triangle-1.600-v1.0"
 date-released: "2026-12-29"
 keywords:
   - opaque set
   - unit square barrier problem
+  - equilateral triangle barrier
   - discrete geometry
   - geometric measure theory
   - computer-assisted proof
@@ -20,11 +21,12 @@ keywords:
   - AI mathematical research
 abstract: >-
   Barrier-Bench evaluates autonomous AI mathematical research on the century-old
-  unit-square opaque set (barrier) problem. The repository provides: (1) the
-  unconditional full-plane lower bound L_Q >= 2.2227660006 (v0.9, 724p/124ch,
-  1.115T-pair double-verified; Gen-1 finale log at 2.2247292490), and (2) eight
-  independent companion monographs including two distinct computer-assisted
-  resolutions of the pure exterior barrier problem (L_ext > 2.6431 via Green's
-  theorem and L_ext > 2.6671 > 8/3 > U = sqrt(2) + sqrt(6)/2 via projective
-  checkerboard pricing, forcing interior length > 0.000033426747, leaked line
-  measure > 0.000037, and a 1/D multi-hole material-sharing law).
+  unit-square and equilateral-triangle opaque set (barrier) problems. The
+  repository provides: (1) the unconditional full-plane unit-square lower bound
+  L_Q >= 2.2227660006 (v0.9, 724p/124ch, 1.115T-pair double-verified; Gen-1
+  finale log at 2.2247292490), (2) two independent computer-assisted resolutions
+  of the unit-square pure exterior barrier problem (L_ext > 2.6431 via Green's
+  theorem and L_ext > 2.6671 > 8/3 > U via projective checkerboard pricing), and
+  (3) the unconditional full-plane equilateral-triangle record b_tri >=
+  1.600036960 (2.095B-node dual-verified) paired with a 6-way equivalence to
+  linear savings at the Jones 3-way junction.

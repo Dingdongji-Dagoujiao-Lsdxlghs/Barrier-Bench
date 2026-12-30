@@ -8,7 +8,7 @@ authors:
   - name: "Astra (AI Research Collaborator)"
 repository-code: "https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench"
 url: "https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench"
-version: "v0.11 + companion-three-components-2.556-v2.0 + companion-anthology-holed-square-23vol-v1.0"
+version: "v0.11 + companion-three-components-jones-equality-v1.0"
 date-released: "2026-12-30"
 keywords:
   - opaque set
@@ -26,17 +26,15 @@ abstract: >-
   unit-square, unit-cube, and equilateral-triangle opaque set (barrier)
   problems. The repository provides: (1) the unconditional self-contained
   full-plane unit-square world record L_Q >= 2.2250968031 (v0.11, 271p
-  Bidirectional Synthesis + 52-manuscript HTML Proof Index, building on the
-  745p/126ch v0.10 monograph) together with the unconditional 3D unit-cube
-  surface area record H^2(B) > 3.228819467 (12-slice/24-ray coupling), (2) the
-  pure exterior unit-square record L_ext > 2.669525800 > 8/3 > U (mandatory
-  interior length > 0.000131961025, depth h = 0.0057252426), (3) the full-plane
-  connected-component ladder: <= 2 components H^1(E) >= U with unique compact
-  equality = Jones and L + (3/2)b >= U, and <= 3 components (16-direction T4)
-  H^1(E) >= 3615/(1000*sqrt(2)) = 2.556191013989... with L + 3b >=
-  2.556191013989..., (4) the unconditional equilateral-triangle record b_tri >=
-  1.600036960 paired with a 6-way equivalence to linear savings at the Jones
-  3-way junction, and (5) the complete 909-page 23-volume Collected Edition
-  "The Holed Square" (60 outer + 1,218 nested SHA-256 verified files, including
-  the 4-disk inverse-flux series and Vol. 23's 90.14x critical-angle separation
-  between same-dimension, same-measure Cantor light sets).
+  Bidirectional Synthesis + 52-manuscript HTML Proof Index) together with the
+  unconditional 3D unit-cube surface area record H^2(B) > 3.228819467, (2) three
+  completely solved major subproblems: ALL pure exterior barriers (L_ext >
+  2.669525800 > 8/3 > U), ALL full-plane <= 2 connected-component barriers
+  (H^1(E) >= U with unique compact equality = Jones and L + (3/2)b >= U), and
+  ALL full-plane <= 3 connected-component barriers (H^1(E) >= U = sqrt(2) +
+  sqrt(6)/2, unique closed equality = Jones up to 1 isolated point via 220,698
+  contradiction certificates, sharp infinite-dust stability L + 3b >= U across
+  1,035,471 leaves, and finite straight-edge Steiner-forest minimizer existence
+  for every fixed k >= 1), (3) the unconditional equilateral-triangle record
+  b_tri >= 1.600036960, and (4) the complete 909-page 23-volume Collected
+  Edition "The Holed Square" (1,218 nested SHA-256 verified files).

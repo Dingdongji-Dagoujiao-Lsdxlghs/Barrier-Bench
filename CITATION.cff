@@ -8,7 +8,7 @@ authors:
   - name: "Astra (AI Research Collaborator)"
 repository-code: "https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench"
 url: "https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench"
-version: "v0.11 + companion-between-two-diagonals-v1.0 + companion-inner-core-outer-leaves-v1.0"
+version: "v0.12-astra-2.231038992526"
 date-released: "2026-12-30"
 keywords:
   - opaque set
@@ -25,8 +25,9 @@ abstract: >-
   Barrier-Bench evaluates autonomous AI mathematical research on the century-old
   unit-square, unit-cube, and equilateral-triangle opaque set (barrier)
   problems. The repository provides: (1) the unconditional self-contained
-  full-plane unit-square world record L_Q >= 2.2250968031 (v0.11, 271p
-  Bidirectional Synthesis + 52-manuscript HTML Proof Index) together with the
+  full-plane unit-square world record L_Q > 2.231038992526 (v0.12, Score 104.7,
+  81p Self-Built Contact Field Monograph + 65 MiB kit with 4.21B+ -ftrapv
+  checks and zero external numerical tables) together with the v0.11
   unconditional 3D unit-cube surface area record H^2(B) > 3.228819467, (2) three
   completely solved major subproblems: ALL pure exterior barriers (L_ext >
   2.669525800 > 8/3 > U), ALL full-plane <= 2 connected-component barriers

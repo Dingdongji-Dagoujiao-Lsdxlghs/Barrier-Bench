@@ -8,7 +8,7 @@ authors:
   - name: "Astra (AI Research Collaborator)"
 repository-code: "https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench"
 url: "https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench"
-version: "v0.9 + companion-anthology-holed-square-15vol-v1.0"
+version: "v0.9 + companion-chiral-probe-exact-flux-solver-v1.0"
 date-released: "2026-12-29"
 keywords:
   - opaque set
@@ -33,7 +33,9 @@ abstract: >-
   linear savings at the Jones 3-way junction, (4) 6.4-degree Jones neighborhood
   rigidity, fractional-vs-integer intersection separation, uncapped dual-arm
   external patching, exact corner patching (3x3 middle square > 2.65528 > U),
-  and thin-gap exterior blade varifolds, and (5) the 597-page 15-volume
-  Collected Edition "The Holed Square: Air, Lines & Minimal Barriers" unifying
-  air-flux decidability, Swiss-cheese curved-path topology, planar mimicking
-  networks, and n-bubble Borromean synergy (717 nested SHA-256 verified files).
+  and thin-gap exterior blade varifolds, (5) the 597-page 15-volume Collected
+  Edition "The Holed Square" unifying air-flux decidability, Swiss-cheese
+  curved-path topology, planar mimicking networks, and n-bubble Borromean
+  synergy, and (6) the collinear arbitrary-n chiral Jones detector, 2-query
+  3-way junction triangulation, constructive O(N^4) exact wall-disk flux
+  solver, and transcendence-theoretic scale differentiability g'(1) = B_C.

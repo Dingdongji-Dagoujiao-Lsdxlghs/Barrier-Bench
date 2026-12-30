@@ -8,7 +8,7 @@ authors:
   - name: "Astra (AI Research Collaborator)"
 repository-code: "https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench"
 url: "https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench"
-version: "v0.14-astra-2.23480573129 + companion-descending-along-axis-to-plane-v1.0"
+version: "v0.14-astra-2.23480573129 + companion-two-chords-sliding-tree-v1.0"
 date-released: "2026-12-30"
 keywords:
   - opaque set

@@ -8,8 +8,8 @@ authors:
   - name: "Astra (AI Research Collaborator)"
 repository-code: "https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench"
 url: "https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench"
-version: "v0.11-astra-2.2250968031"
-date-released: "2026-12-29"
+version: "v0.11 + companion-three-components-2.532 + companion-four-disk-inverse-flux-light"
+date-released: "2026-12-30"
 keywords:
   - opaque set
   - unit square barrier problem
@@ -31,10 +31,13 @@ abstract: >-
   surface area record H^2(B) > 3.228819467 (12-slice/24-ray coupling), (2) the
   pure exterior unit-square record L_ext > 2.669525800 > 8/3 > U (mandatory
   interior length > 0.000131961025, depth h = 0.0057252426), (3) the full-plane
-  two-connected-component Jones theorem (H^1(E) >= U with unique compact
-  equality = Jones, infinite-dust stability L + (3/2)b >= U, and unbounded
-  classification J \ {O} subset E), (4) the unconditional full-plane
-  equilateral-triangle record b_tri >= 1.600036960 paired with a 6-way
-  equivalence to linear savings at the Jones 3-way junction, and (5) the
-  complete 667-page 18-volume Collected Edition "The Holed Square" (849 nested
-  SHA-256 verified files).
+  connected-component ladder: <= 2 components H^1(E) >= U with unique compact
+  equality = Jones and L + (3/2)b >= U, and <= 3 components H^1(E) >=
+  3581/(1000*sqrt(2)) > 2.53214938 with L + 3b >= 2.53214938, (4) the
+  unconditional equilateral-triangle record b_tri >= 1.600036960 paired with a
+  6-way equivalence to linear savings at the Jones 3-way junction, (5) the
+  667-page 18-volume Collected Edition "The Holed Square" (849 verified files),
+  and (6) the 224-page 5-volume Four-Disk Inverse Air-Flux & Oblique-Light
+  Variational Series (exact unattained infima 12.366815445660... and
+  double-proved 13.270670482055..., seam coefficient 3.49485538769..., and
+  5-regime free-light classification z* = 0.261549923715...).

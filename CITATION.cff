@@ -8,7 +8,7 @@ authors:
   - name: "Astra (AI Research Collaborator)"
 repository-code: "https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench"
 url: "https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench"
-version: "v0.9 + companion-open-bubbles-planar-air-networks-v1.0"
+version: "v0.9 + companion-anthology-holed-square-15vol-v1.0"
 date-released: "2026-12-29"
 keywords:
   - opaque set
@@ -31,12 +31,9 @@ abstract: >-
   (3) the unconditional full-plane equilateral-triangle record b_tri >=
   1.600036960 (2.095B-node dual-verified) paired with a 6-way equivalence to
   linear savings at the Jones 3-way junction, (4) 6.4-degree Jones neighborhood
-  rigidity, fractional-vs-integer intersection separation, and uncapped dual-arm
-  external patching theorems, (5) exact corner-patching optimality (55%
-  full-plane / 48.2% interior), the 3x3 middle-square theorem (R_out(1/3) >
-  1.98861820, total > 2.65528 > U), and exact thin-gap exterior blade varifolds,
-  and (6) an 11-volume air-flux, decidability, curved-path topology, and planar
-  multi-terminal air-network theory (exact planar mimicking networks, n-bubble
-  Borromean synergy across 524,248 subsets, Strong Hanani-Tutte synergy-graph
-  planarity, sharp 2/3 K_5 distance, and open-bubble inclusion-minimal
-  indistinguishability).
+  rigidity, fractional-vs-integer intersection separation, uncapped dual-arm
+  external patching, exact corner patching (3x3 middle square > 2.65528 > U),
+  and thin-gap exterior blade varifolds, and (5) the 597-page 15-volume
+  Collected Edition "The Holed Square: Air, Lines & Minimal Barriers" unifying
+  air-flux decidability, Swiss-cheese curved-path topology, planar mimicking
+  networks, and n-bubble Borromean synergy (717 nested SHA-256 verified files).

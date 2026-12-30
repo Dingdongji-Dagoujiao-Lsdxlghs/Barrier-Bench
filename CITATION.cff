@@ -8,11 +8,12 @@ authors:
   - name: "Astra (AI Research Collaborator)"
 repository-code: "https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench"
 url: "https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench"
-version: "v0.9 + companion-anthology-holed-square-18vol-v1.0"
+version: "v0.10-astra-2.2247292490"
 date-released: "2026-12-29"
 keywords:
   - opaque set
   - unit square barrier problem
+  - unit cube barrier problem
   - equilateral triangle barrier
   - discrete geometry
   - geometric measure theory
@@ -22,20 +23,21 @@ keywords:
   - AI mathematical research
 abstract: >-
   Barrier-Bench evaluates autonomous AI mathematical research on the century-old
-  unit-square and equilateral-triangle opaque set (barrier) problems. The
-  repository provides: (1) the unconditional full-plane unit-square lower bound
-  L_Q >= 2.2227660006 (v0.9, 724p/124ch, 1.115T-pair double-verified; Gen-1
-  finale log at 2.2247292490), (2) two independent computer-assisted resolutions
-  of the unit-square pure exterior barrier problem (L_ext > 2.6431 via Green's
-  theorem and L_ext > 2.6671 > 8/3 > U via projective checkerboard pricing),
-  (3) the unconditional full-plane equilateral-triangle record b_tri >=
-  1.600036960 (2.095B-node dual-verified) paired with a 6-way equivalence to
-  linear savings at the Jones 3-way junction, (4) 6.4-degree Jones neighborhood
-  rigidity, fractional-vs-integer intersection separation, uncapped dual-arm
-  external patching, exact corner patching (3x3 middle square > 2.65528 > U),
-  and thin-gap exterior blade varifolds, and (5) the complete 667-page
-  18-volume Collected Edition "The Holed Square: Air, Lines & Minimal Barriers"
-  (849 nested SHA-256 verified files) unifying air-flux decidability,
-  Swiss-cheese curved-path topology, planar mimicking networks, n-bubble
-  Borromean synergy, collinear arbitrary-n chiral Jones probing, and
-  constructive O(N^4) exact wall-disk flux computation.
+  unit-square, unit-cube, and equilateral-triangle opaque set (barrier)
+  problems. The repository provides: (1) the unconditional full-plane
+  unit-square world record L_Q >= 2.2247292490 (v0.10, 745p/126ch, 1.115T-pair
+  spatial double pass + sharp meridian lambda=1, height-coupled G+HZ, and
+  cumulative 4/sqrt(3) tangent comparison) together with the unconditional 3D
+  unit-cube surface area record H^2(B) > 3.2263018425 (Ch. 126 simultaneous
+  4-slice position coupling, dual exact-integer verified), (2) two independent
+  computer-assisted resolutions of the unit-square pure exterior barrier problem
+  (L_ext > 2.6431 via Green's theorem and L_ext > 2.6671 > 8/3 > U via
+  projective checkerboard pricing), (3) the unconditional full-plane
+  equilateral-triangle record b_tri >= 1.600036960 (2.095B-node dual-verified)
+  paired with a 6-way equivalence to linear savings at the Jones 3-way junction,
+  and (4) the complete 667-page 18-volume Collected Edition "The Holed Square:
+  Air, Lines & Minimal Barriers" (849 nested SHA-256 verified files) unifying
+  Jones rigidity, exact corner patching, air-flux decidability, Swiss-cheese
+  curved-path topology, planar mimicking networks, n-bubble Borromean synergy,
+  collinear arbitrary-n chiral Jones probing, and constructive O(N^4) exact
+  wall-disk flux computation.

@@ -25,9 +25,9 @@
 
 ---
 
-> **Main Benchmark Track (`v0.9`, 724-Page / 124-Chapter Edition + 119-Page Excerpt, Ongoing):** The **Astra = 100** unconditional self-contained 2D main anchor stands at **`L_Q ≥ 2.2227660006`** (563 verified files, 3D unit-cube slice transfer **`≥ 3.22330063900144`**), powered by a full-plane `A = 2.225` 32-tangent / 24-direction spatial certificate double-verified across **`557,448,517,312`** (Pass 1) and **`1,114,894,794,752`** (Pass 2, 1.115 trillion) starting region pairs. *(Gen-1 finale `A = 2.227` double pass has completed at **`L_Q ≥ 2.2247292490`** — see [audit log](logs/full-plane-double-audit-2.2247292490.txt) and Section 6; `v0.9` remains `Latest` until `v0.10` verification completes.)* A machine-checked **Lean 4** verification harness (`Spec.lean` + `#print axioms`) is planned as work in progress.
+> **Main Benchmark Track (`v0.10` `Latest`, 745-Page / 126-Chapter Augmented Edition + 21-Page Ch. 123–126 Addendum):** The **unconditional self-contained 2D world record** now stands at **`L_Q ≥ 2.2247292490`** (**`Score = 101.1`** on the frozen `v0.9 = 100.0` scale; `+0.001963` over `v0.9`), and the **unconditional 3D unit-cube surface area record** jumps to **`H²(B) > 3.2263018425`** (`+0.003001` over `v0.9` via Ch. 126 simultaneous 4-slice position coupling)! Powered by the `A = 2.227` full-plane spatial certificate double-verified across **`557,448,517,312`** (Pass 1) and **`1,114,894,794,752`** (Pass 2, 1.115 trillion) pairs + Ch. 123 sharp `λ = 1` meridian antiderivatives + Ch. 124 height-coupled `G + HZ` + Ch. 125 cumulative `4/√3` tangent theorem (`u428.json`, `1,024` sectors) + Ch. 126 dual-verified 3D cube affine transfer. A machine-checked **Lean 4** verification harness (`Spec.lean` + `#print axioms`) is planned as work in progress.
 >
-> **Companion Structural Track (Section 4 — Strictly Separated from `Astra = 100`):** Seventeen independent peer-reviewable companion releases exploring the problem **from the opposite / structural direction, dual air-flux / planar-network & curved-path topology, exact geometric sensing, and sister shapes** (never altering the unconditional unit-square anchor `v0.9`):
+> **Companion Structural Track (Section 4 — Strictly Separated from the Main Leaderboard):** Seventeen independent peer-reviewable companion releases exploring the problem **from the opposite / structural direction, dual air-flux / planar-network & curved-path topology, exact geometric sensing, and sister shapes** (never altering the unconditional unit-square anchor `v0.10`):
 > - **[📚 667p 18-Volume Grand Finale / #17] [`companion-anthology-holed-square-18vol-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-anthology-holed-square-18vol-v1.0)** (667p / 589ch / 18 Volumes + 1p Diagram): ***The Holed Square: Air, Lines & Minimal Barriers* (Complete 18-Volume Collected Edition)** + 1-page visual diagram *Where the Eight Units Hide* (`9 + 2 + 18 + 2 + 9 = 40` vs. `48`) + unified `74 MiB` verification archive (`50` outer + `849` nested SHA-256 files + `18/18` verified kits).
 > - **[🧭 Chiral Probe & Exact Flux Solver / #16] [`companion-chiral-probe-exact-flux-solver-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-chiral-probe-exact-flux-solver-v1.0)** (2 monographs, 52p / 48ch: `row/`, `disklaw/`): **Collinear arbitrary-`n` chiral Jones detector (`40` vs. `48` at `n = 4`, blind on all `2ⁿ − 2` proper subsets)**, **2-query 3-way junction triangulation** (radius `1/2`, exact middle-disk notch `2.526163948…`), **constructive `O(N⁴)` planar dual-graph flux solver** (`700` brute-force cuts, `132/132` exact symbolic vs. integer-bound agreement), and **transcendence-theoretic rational-input differentiability `g'(1) = B_C`** + all-side-length 4-disk diagonal theorem (`96/96` SHA-256 + `404` masks `< 5e-12` + `12` derivative checks PASS).
 > - **[📚 597p 15-Volume Edition / #15] [`companion-anthology-holed-square-15vol-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-anthology-holed-square-15vol-v1.0)** (597p / 525ch / 15 Volumes): Earlier 15-volume snapshot (`717` nested SHA-256 files; superseded by 18-volume Companion #17 above).
@@ -39,8 +39,7 @@
 > - **[🏆 Sister SOTA / #9] [`companion-equilateral-triangle-1.600-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-equilateral-triangle-1.600-v1.0)** (42p `hightri/` + 30p `tripod/`): **Unconditional unit-side equilateral triangle record `b_△ ≥ 1.600036960`** (vs. `1.54` preprint; sharp non-convex angular theorem + general polygon cubic bound `2d² + (4/3)d³` for the square; dual `-ftrapv` C++17 verified across `687.4M` & `2.095B` nodes + `11/11` controls) **+ 6-way equivalence with linear savings at the Jones 3-way junction**.
 > - **[🏆 Flagship / #8] [`companion-pure-exterior-2.6671-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-pure-exterior-2.6671-v1.0)** (45p / 40ch, `sill/`): **Independent Second Proof Breaking `8/3` — `L_ext > 2.6671 > 8/3 > U`**, mandatory interior length **`> 0.000033426747`** (6 depths up to `0.005`), leaked line measure **`> 0.000037`**, and **multi-hole `1/D` sharing law (`38.2η`, two unit holes at `10⁴`: `> 5.2937`)**.
 > - **[🏆 Flagship / #7] [`companion-pure-exterior-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-pure-exterior-v1.0)** (12p + 1p explicit-η note): **First Complete Resolution (Green's Theorem Engine) — `L + 6,900,000 ε > 2.6431 > U`**, explicit simultaneous interior-depth constant `η = 4 × 10⁻¹⁰` (distance `> 1/20,000` from all `∂K` simultaneously; triple-verified in `20 s`).
-> - **[#6] [`companion-all-convex-shells-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-all-convex-shells-v1.0)** (34p / 24ch): **Uniform lower bound `B* > 2.64 > U` for ALL closed convex shells `K_j ⊇ Q`** + positive-thickness stability `η > 0`.
-> - **[#1–#5]** Local Jones `d³` junction geometry ([`#1`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-jones-junction-v1.0)), Anti-fog & trunks ([`#2`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-microshards-trunks-v1.0)), Boundary blades & disk exteriors ([`#3`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-boundary-blades-exterior-v1.0)), Convex shells & all ellipses ([`#4`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-convex-shells-ellipses-v1.0)), and Continuous `0.35` trees & half-strips ([`#5`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-convex-chords-overhang-v1.0)).
+> - **[#1–#6]** Local Jones `d³` junction geometry ([`#1`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-jones-junction-v1.0)), Anti-fog & trunks ([`#2`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-microshards-trunks-v1.0)), Boundary blades & disk exteriors ([`#3`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-boundary-blades-exterior-v1.0)), Convex shells & all ellipses ([`#4`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-convex-shells-ellipses-v1.0)), Continuous `0.35` trees & half-strips ([`#5`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-convex-chords-overhang-v1.0)), and Uniform ALL convex shells `> 2.64` ([`#6`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-all-convex-shells-v1.0)).
 
 ---
 
@@ -55,7 +54,7 @@ Standard AI benchmarks saturate quickly and suffer from training-data contaminat
 - **Best known upper bound (Jones, 1964, 4-segment construction):**  
   $$U = \sqrt{2} + \frac{\sqrt{6}}{2} \approx 2.63895843$$
 - **Two Complementary Research Directions (Strictly Separated in This Repo):**
-  1. **Primary Benchmark Track — From Below (Sections 2–3):** Push the **unrestricted** general lower bound $L_Q \ge L$ upward from $2.0$ toward $U$. Only this track scores on the `Barrier-Bench` leaderboard (`Latest` release).
+  1. **Primary Benchmark Track — From Below (Sections 2–3):** Push the **unrestricted** general lower bound $L_Q \ge L$ upward from $2.0$ toward $U$ (plus 3D unit-cube transfer $\mathcal{H}^2(B)$). Only this track scores on the `Barrier-Bench` leaderboard (`Latest` release = **`v0.10-astra-2.2247292490`**).
   2. **Companion Track — Reverse / Structural, Dual Air-Flux / Sensing & Sister-Shape Results (Section 4):** Culminating in **two independent resolutions of the pure exterior barrier problem ($L_{\mathrm{ext}} > 2.6671 > 8/3 > U$ and $L + 6\,900\,000\,\varepsilon > 2.6431$)**, the **unconditional equilateral-triangle record ($b_\triangle \ge 1.600036960$) + 6-way Jones-junction equivalence**, **`6.4°` Jones rigidity + fractional-vs-integer intersection separation + exact corner patching**, and the complete **667-page 18-volume Collected Edition (*The Holed Square*, 849 verified files)**.
 
 ---
@@ -63,11 +62,13 @@ Standard AI benchmarks saturate quickly and suffer from training-data contaminat
 ## 2. Main Leaderboard Rules & Scoring Scale (Primary Track: From Below)
 
 **Unconditional Main Leaderboard Rule:**  
-Only **100% self-contained, unconditional general lower bounds** for unrestricted planar sets $B \subset \mathbb{R}^2$ on the unit square with an archived self-contained verification kit qualify for the main anchor. Results relying on external unformalized tables/preprints (such as Youcheng Wang's `2612.08927v1` or Tasso's `2511.12636` v2), restricted subclasses (pure exterior, convex-shell, pre-blocked center, finite component counts, Jones-neighborhood rigidity, trunk + fog models), dual air-flux/sensing/topology theorems, sister shapes (equilateral triangle), or unbundled standalone logs are tracked separately in Sections 3, 4, and 6.
+Only **100% self-contained, unconditional general lower bounds** for unrestricted planar sets $B \subset \mathbb{R}^2$ on the unit square with an archived self-contained verification kit qualify for the main leaderboard. Results relying on external unformalized tables/preprints (such as Youcheng Wang's `2612.08927v1` or Tasso's `2511.12636` v2), restricted subclasses (pure exterior, convex-shell, pre-blocked center, finite component counts, Jones-neighborhood rigidity, trunk + fog models), dual air-flux/sensing/topology theorems, or sister shapes (equilateral triangle) are tracked separately in Sections 3, 4, and 6.
 
-### Logarithmic Difficulty Scale (`Astra = 100` Anchor)
+### Logarithmic Difficulty Scale (Frozen `v0.9 = 100.0` Anchor)
 
 $$\text{Score}(L) = 100 \times \frac{\ln\!\left(\frac{U - 2}{U - L}\right)}{\ln\!\left(\frac{U - 2}{U - 2.2227660006}\right)}$$
+
+*(The denominator remains frozen at `v0.9 = 2.2227660006` so historical scores never drift as new records exceed `100.0`.)*
 
 | Entry / Milestone | Type | Lower Bound $L_Q \ge$ | Barrier-Bench Score | Notes |
 |---|---|---:|---:|---|
@@ -82,11 +83,10 @@ $$\text{Score}(L) = 100 \times \frac{\ln\!\left(\frac{U - 2}{U - L}\right)}{\ln\
 | Astra `v0.5` / `v0.6` (`tilt`) | Unconditional (AI) | `2.2021241` | `88.7` | 597p / 106ch; symmetric angular derivative |
 | Astra `v0.7` (`wing`) | Unconditional (AI) | `2.2028705` | `89.1` | 623p / 112ch; 48-arc skew-adapted profile |
 | Astra `v0.8` (`A=2.216`) | Unconditional (AI) | `2.2134773` | `94.9` | 687p / 122ch; first 32-tangent full-plane double pass |
-| Astra `v0.9` base (`A=2.225`) | Unconditional (AI) | `2.2223042` | `99.7` | `A=2.225` full-plane (`557.4B` + `1.115T` pairs, depth 35) |
-| **Astra `v0.9` (`A=2.225` + Ch. 119 §12, Current Anchor)** | **Unconditional (AI)** | **`2.2227660006`** | **`100.0`** | **724p / 124ch; 5-curve 32-label shift + Ch. 122 double-tangent cubics + 3-stage segmented chord conversion (`+0.00929` over `v0.8`)** |
-| *Astra Gen-1 Finale (`A=2.227`, Log Verified — Pending Kit)* | *Unconditional (AI, Pending Archival)* | *`2.2247292490`* | *`101.1`* | *Pass 1 (`557.4B`) + Pass 2 (`1.115T`) + `2,049` shift & `u428` angle checks passed ([audit log](logs/full-plane-double-audit-2.2247292490.txt)); awaiting `v0.10` kit audit & promotion* |
+| Astra `v0.9` (`A=2.225`, Frozen `100.0` Anchor) | Unconditional (AI) | `2.2227660006` | `100.0` | 724p / 124ch; 3D cube `≥ 3.2233006390` |
+| **🏆 Astra `v0.10` (`A=2.227` + Ch. 123–126, `Latest` World Record)** | **Unconditional (AI)** | **`2.2247292490`** | **`101.1`** | **745p / 126ch; `557.4B` + `1.115T` spatial double pass + sharp `λ = 1` + `G + HZ` + cumulative `4/√3` (`1,024` sectors) + 3D cube `> 3.2263018425` (4-slice coupling)** |
 | *1st-Gen Single-Center Method Ceiling* | *Method Ceiling (Ch. 116 & 119)* | *`< 2.2473944968`* | *`114.2`* | *297 off-grid rational marks: `< 2.2466746279` uniform / `< 2.2473944968` segmented (caps proof method, not true $L_Q$)* |
-| *Conditional Track (Wang + Astra)* | *Conditional (External Table)* | *`> 2.300457`* | *`148.2`* | *Depends on Wang's external contact table (`2612.08927v1`); excluded from main anchor* |
+| *Conditional Track (Wang + Astra)* | *Conditional (External Table)* | *`> 2.300457`* | *`148.2`* | *Depends on Wang's external contact table (`2612.08927v1`); 3D cube `> 3.3026393888` via Ch. 126; excluded from unconditional main leaderboard* |
 | Near-Term Milestone Target | Unconditional Target | `2.3500000` | `185.1` | Active research target |
 | Milestone Target | Unconditional Target | `2.4000000` | `229.4` | Deep frontier |
 | Milestone Target | Unconditional Target | `2.5000000` | `355.9` | Approaching Jones conjecture |
@@ -94,26 +94,25 @@ $$\text{Score}(L) = 100 \times \frac{\ln\!\left(\frac{U - 2}{U - L}\right)}{\ln\
 
 ---
 
-## 3. Primary Track Highlights — `v0.9` (`724 pages / 124 chapters` + `119-page excerpt`, 563 verified files)
+## 3. Primary Track Highlights — `v0.10` (`745 pages / 126 chapters` + `21-page Ch. 123–126 Addendum`)
 
-Compared to `v0.8` (687p / 122ch, `L_Q ≥ 2.2134773484`), **`v0.9`** climbs through three successive full-plane spatial tables (`A = 2.220 → 2.223 → 2.225`) to reach **`2.2227660006`** (**`+0.0092886522`** over `v0.8`; **`+0.0198955006`** over `v0.7`), raises the 3D unit-cube slice transfer bound to **`≥ 3.22330063900144`**, and closes out virtually every structural question of the 1st-generation single-center framework:
+Compared to `v0.9` (724p / 124ch, `2.2227660006` / 3D `3.2233006390`), **`v0.10`** delivers both a **new unconditional 2D world record (`L_Q ≥ 2.2247292490`, `+0.001963`)** and a **new unconditional 3D unit-cube world record (`H²(B) > 3.2263018425`, `+0.003001`)** through four brand-new chapters (Part XIII):
 
-1. **New Unconditional General Record `L_Q ≥ 2.2227660006` (Ch. 115 & Ch. 119):** Full-plane `A = 2.225` double verification (`557.4B` & `1.115T` pairs, depth 35, `0` failures) + 5-function periodic angular continuation with 32 per-tangent shifts (`2,049` tagged charges) + 11 Ch. 122 double-tangent cubics + 3-stage segmented adjacent-direction conversion.
-2. **Ch. 121《第十七个坐标》:** Exact primal–dual closure across all extra inner-product dimensions ($m = 1 \dots \infty$, saturated by 1 extra coordinate) and all `216,064` position-dependent width coefficients; unified 16D→64D gain in `[0.00000583439, 0.00000583441]`.
-3. **Ch. 122《一条三次曲线在两侧相切》 (`horizon/moments.py`):** Exact closed-form moment-optimal cubic upper envelope discovering the double-tangent family (strict improvement on 21/64 sectors).
-4. **Ch. 120 §6–8 (`horizon/inertia.py`) & Ch. 116 §9 (`horizon/locked.py`):** Certifies `≥ 8,169` independent upward- and downward-curving directions (`≥ 5,888` inside $Q$) and caps fixed-$D$ re-pricing strictly below **`2.2398928546`** (303 marks).
-5. **Standalone 119-Page Executive Excerpt (`Square-Barrier-Excerpt-119p-v0.9.pdf`):** 2-page visual comparison dashboard + complete Ch. 109–124.
+1. **Ch. 123《同一个峰顶，两种走法》 (`refined/sharp.py`):** Proves the sharp meridian comparison constant $\lambda = 1$ using opposite-sign odd antiderivatives $\pm p t(h) U^2$ canceling at peak $h_0$ (4 exact Bernstein polynomials verified in `0.09 s`).
+2. **Ch. 124《角度与峰高的共同估计》 (`b200`–`h407`):** Introduces height-coupled angular test functions $G(\theta) + H(\theta) Z$, breaking past the old Ch. 119 meridian cap `2.22731819` on the same `A = 2.227` spatial table to reach `2.2247082745`.
+3. **Ch. 125《有一段比切线更低，累计仍够》 (`u427`–`u428`):** Proves the exact optimal cumulative square-root tangent slope $\gamma = 4/\sqrt{3}$ (generalized to $\gamma_\ell = 2\ell/(\ell+1)^{1/\ell}$), advancing the unconditional 2D record to **`L_Q ≥ 2.2247292490`** (`1,024` sectors, verified across all 6 chain certificates by both direct and polarized exact integer algorithms + `557.4B` & `1.115T` spatial double pass).
+4. **Ch. 126《同一处的四张切片》 (`obelisk/replay.py`):** Couples 4 oblique slice widths `(z ± ax, x ± az)` at the same spatial point `(x, z)` to prove the exact affine transfer theorem $\mathcal{H}^2(B) \ge \frac{3686139330384731}{1228810199040000} + \frac{1548381441960263}{1536012748800000}\,\delta$, yielding **`H²(B) > 3.2263018425`** unconditionally (dual-verified by independent square-grid & triangle-subdivision exact integer engines in `38.86 s`).
 
 ---
 
 ## 4. Companion Track (Reverse-Direction, Structural, Air-Flux / Sensing & Sister-Shape Monographs)
 
 > **Strict Track Separation — Do Not Confuse with the Main Leaderboard:**  
-> Companion monographs below study the **reverse / structural side**, **dual air-flux / planar-network & geometric sensing theory**, and the **sister equilateral-triangle problem**. **They do NOT modify the unconditional full-plane unit-square lower bound `L_Q ≥ 2.2227660006` or the `Barrier-Bench` main leaderboard (`Astra = 100`, `Latest` = `v0.9-astra-2.2227660006`).**
+> Companion monographs below study the **reverse / structural side**, **dual air-flux / planar-network & geometric sensing theory**, and the **sister equilateral-triangle problem**. **They do NOT modify the unconditional full-plane unit-square lower bound `L_Q ≥ 2.2247292490` (`Latest` = `v0.10-astra-2.2247292490`).**
 
 | Track / Release | Direction & Scope | Headline Theorems | Status |
 |---|---|---|---|
-| **Primary Track (`Latest`)**<br>[`v0.9-astra-2.2227660006`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/v0.9-astra-2.2227660006) | **From Below** — Unrestricted planar sets $B \subset \mathbb{R}^2$ on $Q$ | $L_Q \ge 2.2227660006$ (724p / 124ch, `1.115T`-pair double-verified) | **`Astra = 100` Anchor** |
+| **Primary Track (`Latest`)**<br>[`v0.10-astra-2.2247292490`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/v0.10-astra-2.2247292490) | **From Below** — Unrestricted planar sets $B \subset \mathbb{R}^2$ on $Q$ + 3D unit cube | **$L_Q \ge 2.2247292490$** (`Score = 101.1`, `1.115T`-pair + `1,024`-sector verified) & **3D Cube $\mathcal{H}^2(B) > 3.2263018425$** (745p / 126ch) | **🏆 `Latest` World Record** |
 | **📚 Companion #17 (667p 18-Volume Grand Finale)**<br>[`companion-anthology-holed-square-18vol-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-anthology-holed-square-18vol-v1.0) | ***The Holed Square* — Complete 18-Volume Anthology (`read/`) + 1-Page Diagram** | Unified cross-linked 667-page / 589-chapter book + 1p diagram (`9 + 2 + 18 + 2 + 9 = 40` vs `48`) + complete `74 MiB` archive bundling all 18 verification kits (`50` outer + `849` nested SHA-256 files + `rebind.py`) | **667p (18 vols), 50 Outer + 849 Nested SHA-256 + 18/18 Kits PASS** |
 | **🧭 Companion #16 (Chiral Probe & Exact Flux Solver)**<br>[`companion-chiral-probe-exact-flux-solver-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-chiral-probe-exact-flux-solver-v1.0) | **Collinear $n$-Bubble Chiral Jones Detector, Junction Triangulation & Exact $O(N^4)$ Wall-Disk Solver** — 2 monographs (`row/`, `disklaw/`) | Arbitrary-$n$ collinear chiral Jones detector $f_{E_\pm}(I) = 12|I| - \mathbf{1}_{\{|I|=n\}}(\pm\tau)_+$ (`40` vs `48` at $n=4$); 2-query 3-way junction triangulation (radius `1/2`, exact middle-disk notch `2.526163948…`); **constructive $O(N^4)$ planar dual-graph flux solver** (`700` brute-force cuts, `132/132` exact symbolic agreement); **transcendence-theoretic rational-input differentiability $g'(1) = B_C$** & all-side-length 4-disk theorem | **52p (2 vols), 96/96 SHA-256 + `404` Masks (`< 5e-12`) + `12` Derivative Checks PASS** |
 | **📚 Companion #15 (597p 15-Volume Edition)**<br>[`companion-anthology-holed-square-15vol-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-anthology-holed-square-15vol-v1.0) | ***The Holed Square* — Earlier 15-Volume Snapshot** | 597p / 525ch / 15-volume edition (`717` nested SHA-256 files; superseded by 18-volume Companion #17) | **597p (15 vols), 717 SHA-256** |
@@ -121,7 +120,7 @@ Compared to `v0.8` (687p / 122ch, `L_Q ≥ 2.2134773484`), **`v0.9`** climbs thr
 | **🌀 Companion #13 (Air Topology & Curved Paths)**<br>[`companion-air-topology-curved-paths-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-air-topology-curved-paths-v1.0) | **Swiss-Cheese Air Topology, Curvature Thresholds, Bending Energy & Homotopy Inversion** — 5 monographs (`air/`, `threshold/`, `charge/`, `orient/`, `channel/`) | Totally disconnected near-Jones barriers + 5-peak radial probe; sharp curvature switch $D_E(B)$ + ultrametric law + arbitrary codimension; additive $L^p$ bending energy & atomless Cantor distribution; full-circle directional inverse characterization; **exact prescribed minimal length $T > U$ with $C^\infty$ penetrability & exterior homotopy inversion** | **187p (5 vols), 225/225 SHA-256 + All 5 Kits PASS (`3.33 s`)** |
 | **💨 Companion #12 (Air Flux & Decidability)**<br>[`companion-air-flux-decidability-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-air-flux-decidability-v1.0) | **Bubble Inner Walls, Air-Flux Wall Recognition & Finite-Query Decidability** — 4 monographs (`skin/`, `airflow/`, `watch/`, `joint/`) | Sharp $L \le S \le \frac{\pi}{2}L$ & scale-corrected diameter recovery; `2:1` half-flux support recovery + $\frac{\pi\sqrt{17}}{16}$ length constant + bubble cost $\kappa\sum P \le \Delta + g$; exact finite-query complexity $\lceil(n-k+1)/2\rceil$ & near-optimal infinite-wall undecidability even with exact real flux; **finite-halting exact-flux decidability for finite straight segments + sharp 5-rod 3-state counterexample (`L = 7/2`)** | **164p (4 vols), 198/198 SHA-256 + All 4 Kits PASS (`~37 s`)** |
 | **🔷 Companion #11 (Corner Patching & Varifolds)**<br>[`companion-center-square-corners-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-center-square-corners-v1.0) | **Center Square, Four-Corner Patches, `3×3` Middle Square & Exterior Blade Varifolds** (`patches/`) | Exact radial optimum $R(t) = 2\sqrt{2}(1-t)$ for $t \ge 55\%$ full-plane / $48.2\%$ interior + computer-free arbitrary convex polygon theorem; **`3×3` middle square $R_{\mathrm{out}}(1/3) > 1.98861820$ (total $> 2.65528 > U$)**; exact thin-gap exterior blade limit $\sum[2+2\log(1+\csc(\theta_i/2))]$ (`7.52549` for square), $O(\epsilon^3)$ opposite-edge borrowing & unique varifold convergence | **51p / 48ch, 65/65 SHA-256 + Dual `linear_a`/`linear_b` (`359,880` verts) & `verify`/`second` (`9,865` cells, `320 s`)** |
-| **🎯 Companion #10 (Rigidity & Integrality)**<br>[`companion-jones-rigidity-integer-intersections-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-jones-rigidity-integer-intersections-v1.0) | **Jones `6.4°` Rigidity, Dual-Arm Patching & Integer-Intersection Separation** — 4 monographs (`cone/`, `split/`, `duet/`, `axis/`) | **`6.4°` 4-arm cone rigidity** (`434,762` triangles, `12.17M` sextic coeffs, unique Jones equality); **`O(e³)` fractional fog (`M ≤ 13d^{2/3}`) vs `Ω(e²)` real barriers (`M ≤ 22d`)** + directionless photo gap `≥ e/100,000`; **uncapped dual-slanted (`≥ 1.0001×`) & dual-vertical (`≥ (1+10⁻⁸)×`)** external patching | **112p (4 vols), 137 SHA-256 + All 4 Dual/Exact Verifiers + `50/50` Negative Controls PASS (`~221 s`)** |
+| **🎯 Companion #10 (Rigidity & Integrality)**<br>[`companion-jones-rigidity-integer-intersections-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-jones-rigidity-integer-intersections-v1.0) | **Jones `6.4°` Rigidity, Dual-Arm Patching & Integer-Intersection Separation** — 4 monographs (`cone/`, `split/`, `duet/`, `axis/`) | **`6.4°` 4-arm cone rigidity** (`434,762` triangles, `12.17M` sextic coeffs, unique Jones equality); **`O(e³)` fractional fog ($M \le 13d^{2/3}$) vs `Ω(e²)` real barriers ($M \le 22d$)** + directionless photo gap `≥ e/100,000`; **uncapped dual-slanted (`≥ 1.0001×`) & dual-vertical (`≥ (1+10⁻⁸)×`)** external patching | **112p (4 vols), 137 SHA-256 + All 4 Dual/Exact Verifiers + `50/50` Negative Controls PASS (`~221 s`)** |
 | **🏆 Companion #9 (Sister SOTA + Equivalence)**<br>[`companion-equilateral-triangle-1.600-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-equilateral-triangle-1.600-v1.0) | **Unrestricted Equilateral Triangle + Jones 3-Way Junction** — Full-plane triangle record & 6-way equivalence | **`b_△ ≥ 1.600036960`** (vs. `1.54` preprint; sharp non-convex angular extremal + square cubic bound $2d^2+\frac{4}{3}d^3$ + clipped tripod $\ge 2.771345 r$); **6-way equivalence: any triangle beats Steiner tree $\iff$ linear savings at Jones junction** + conditional $G \le \frac{9\sqrt{3}}{2}r^2 + O(r^3)$ | **42p + 30p, 53+38 SHA-256 + Dual `-ftrapv` (`687.4M` & `2.095B` nodes, `245 s`) + `11/11` & `110/110` Controls** |
 | **🏆 Companion #8 (Flagship Record)**<br>[`companion-pure-exterior-2.6671-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-pure-exterior-2.6671-v1.0) | **ALL Pure Exterior Barriers $B \cap Q^\circ = \varnothing$ (Proof II — Projective Checkerboard)** — Arbitrary non-convex multilayer shards, leakage, 6 interior depths & multi-hole sharing | **$L_{\mathrm{ext}} > 2.6671 > 8/3 > U$**; mandatory interior length **`> 0.000033426747`** (6 depths up to `0.005`, empty square $< 0.989423$); leaked measure **`M > 0.000037`**; multi-hole sharing **`106η` / `38.2η`** (two unit holes at $10^4$: **`> 5.2937`**) | **45p / 40ch, 55/55 SHA-256 + Dual `-ftrapv` C++17 (`2.667169689` / `2.667170011`) + `8/8` Mutation Tests (`~101 s`)** |
 | **🏆 Companion #7 (Flagship)**<br>[`companion-pure-exterior-v1.0`](https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench/releases/tag/companion-pure-exterior-v1.0) | **ALL Pure Exterior Barriers $B \cap Q^\circ = \varnothing$ (Proof I — Lipschitz Green's Theorem)** — Independent short proof + explicit simultaneous interior depth | **$L + 6\,900\,000\,\varepsilon > 2.6431 > U$**; pure exterior $\mathcal{H}^1(B) > 2.6431$; mandatory interior mass $\varepsilon > 6.00 \times 10^{-10}$; simultaneous interior subset $\mathcal{H}^1(F) > 4 \times 10^{-10}$ at dist $> 1/20\,000$ from all $\partial K$ ($K \supseteq Q$) | **12p + 1p Note, 3 Independent Verifiers (`8.77M` & `8.65M` boxes, `20 s`)** |
@@ -136,74 +135,59 @@ Compared to `v0.8` (687p / 122ch, `L_Q ≥ 2.2134773484`), **`v0.9`** climbs thr
 
 ## 5. Downloads & Independent Verification
 
+### 🏆 Primary Track (`v0.10-astra-2.2247292490` — `Latest` World Record)
+
+Attached under **Releases → `v0.10-astra-2.2247292490`**:
+- `Square-Barrier-Monograph-745p-v0.10.pdf` (745 pages, 126 chapters, 30.0 MiB)
+- `Square-Cube-Addendum-Ch123-126-21p-v0.10.pdf` (21-page Chapters 123–126 Addendum, 2.4 MiB)
+- `Square-Cube-Addendum-Ch123-126-Verification-Kit-v0.10.zip.partaa` – `.partae` (5 split parts, 217 MiB total)
+
+```bash
+cat Square-Cube-Addendum-Ch123-126-Verification-Kit-v0.10.zip.part* \
+  > Square-Cube-Addendum-Ch123-126-Verification-Kit-v0.10.zip
+
+shasum -a 256 Square-Barrier-Monograph-745p-v0.10.pdf \
+  Square-Cube-Addendum-Ch123-126-21p-v0.10.pdf \
+  Square-Cube-Addendum-Ch123-126-Verification-Kit-v0.10.zip
+# Expected 745p PDF SHA-256:    d2a713c043410258cdf6b0121be15aa3a99b1ce837c6622d0660e0948da32c7e
+# Expected 21p Addendum SHA-256: 878e1dd11743a83ca040c8624f348542fde152f907926632275617b33f5ebecf
+# Expected ZIP SHA-256:          3776f1f62212e2b964bd2f162a279163f5464f892a1e7714e5f06027f37aa00e
+
+unzip Square-Cube-Addendum-Ch123-126-Verification-Kit-v0.10.zip -d barrier_v010
+cd barrier_v010 && shasum -a 256 -c SHA256SUMS
+python3 -B refined/sharp.py                  # Ch. 123 sharp λ=1 (< 1 s)
+python3 -B obelisk/replay.py                 # Ch. 126 3D cube > 3.2263018425 (~39 s)
+python3 -B refined/repeat.py --stage angular # Ch. 125 2D square >= 2.2247292490
+```
+
+*(Earlier `v0.9-astra-2.2227660006` 724p / 638 MiB full historical source archive remains preserved under Releases → `v0.9-astra-2.2227660006`.)*
+
 ### 📚 Companion #17 (`companion-anthology-holed-square-18vol-v1.0` — 667p 18-Volume Grand Finale)
-Attached under **Releases → `companion-anthology-holed-square-18vol-v1.0`**:
-- `Where-the-Eight-Units-Hide-1p-Diagram-v1.0.pdf` (1-page visual diagram, 138 KiB)
-- `The-Holed-Square-18-Volume-Anthology-667p-v1.0.pdf` (667 pages, 589 chapters, 38 MiB)
-- `The-Holed-Square-18-Volume-Verification-Bundle-v1.0.zip.partaa` & `.partab` (2 split parts, 74 MiB total; `50` outer + `849` nested SHA-256 files)
-```bash
-cat The-Holed-Square-18-Volume-Verification-Bundle-v1.0.zip.part* \
-  > The-Holed-Square-18-Volume-Verification-Bundle-v1.0.zip
-unzip The-Holed-Square-18-Volume-Verification-Bundle-v1.0.zip -d holed_square_18
-cd holed_square_18/read && python3 verify.py   # checks 50 outer + 849 nested SHA-256 files
-```
+- `Where-the-Eight-Units-Hide-1p-Diagram-v1.0.pdf` (`138 KiB`)
+- `The-Holed-Square-18-Volume-Anthology-667p-v1.0.pdf` (`37.6 MiB`)
+- `The-Holed-Square-18-Volume-Verification-Bundle-v1.0.zip.partaa` & `.partab` (`74 MiB` total; `50` outer + `849` nested SHA-256 files)
 
-### 🧭 Companions #10–#16 Individual Suites
-- **#16 (`companion-chiral-probe-exact-flux-solver-v1.0`):** `row/` (`~1.8 min`), `disklaw/` (`~1 min`)
-- **#14 (`companion-open-bubbles-planar-air-networks-v1.0`):** `trace/` (`~5 s`), `airplanar/` (`< 1 s`)
-- **#13 (`companion-air-topology-curved-paths-v1.0`):** `air/`, `threshold/`, `charge/`, `orient/`, `channel/` (`3.3 s` total)
-- **#12 (`companion-air-flux-decidability-v1.0`):** `skin/`, `airflow/`, `watch/`, `joint/` (`~37 s` total)
-- **#11 (`companion-center-square-corners-v1.0`):** `patches/` (`~5.3 min`, dual linear + dual polynomial)
-- **#10 (`companion-jones-rigidity-integer-intersections-v1.0`):** `cone/`, `split/`, `duet/`, `axis/` (`~221 s` total)
-
-### 🏆 Companion #9 (`companion-equilateral-triangle-1.600-v1.0` — `b_△ ≥ 1.600036960` + Jones Junction Equivalence)
-- `cd tri_kit/hightri && python3 replay.py --jobs 5` (`~4 min`, `53` SHA-256 + `11` controls + `586.9M` primary + `2.095B` variance)
-- `cd tripod_kit/tripod && python3 replay.py` (`< 1 s`, `38` SHA-256 + `75` arrangements + `110` negative controls)
-
-### 🏆 Flagship Companions #8 & #7 (Two Independent Pure Exterior Proofs)
-- **Companion #8 (`companion-pure-exterior-2.6671-v1.0`):** `cd sill_kit/sill && python3 replay.py` (`~100 s`, `L_ext > 2.6671 > 8/3`)
-- **Companion #7 (`companion-pure-exterior-v1.0`):** `cd pure_ext/exterior-square && python3 -B check.py && python3 -B crosscheck.py && python3 -B transverse.py` (`~20 s`, `L + 6.9M ε > 2.6431`)
-
-### Primary Track (`v0.9-astra-2.2227660006` — `Latest`)
-
-Attached under **Releases → `v0.9-astra-2.2227660006`**:
-- `Square-Barrier-Monograph-724p-v0.9.pdf` (724 pages, 124 chapters, 28.8 MiB)
-- `Square-Barrier-Excerpt-119p-v0.9.pdf` (119-page executive excerpt, 6.5 MiB)
-- `Square-Barrier-Sources-and-Verification-Kit-724p-v0.9.zip.partaa` – `.partao` (15 split parts, 638 MiB total)
-
-```bash
-cat Square-Barrier-Sources-and-Verification-Kit-724p-v0.9.zip.part* \
-  > Square-Barrier-Sources-and-Verification-Kit-724p-v0.9.zip
-
-shasum -a 256 Square-Barrier-Monograph-724p-v0.9.pdf \
-  Square-Barrier-Excerpt-119p-v0.9.pdf \
-  Square-Barrier-Sources-and-Verification-Kit-724p-v0.9.zip
-# Expected Full PDF SHA-256:    0abc1f874aa4727f1e179a91c488177aae50ef545f7262602fc8131ef7d4e526
-# Expected Excerpt PDF SHA-256: d9efce51549539a2d3ab35b4dbcc3faa8a27c85a517f8c5820b2040eef26fc86
-# Expected ZIP SHA-256:         6fd17ab43209d18fca4c2c3886e2c77fb0044436ae1911bcd29a58617ca4e90e
-
-unzip Square-Barrier-Sources-and-Verification-Kit-724p-v0.9.zip -d barrier_v09
-cd barrier_v09 && shasum -a 256 -c SHA256SUMS
-python3 -IB reproduce.py continue-price   # certifies 2.2227660006
-```
-
-### Companions #1–#6 Quick Verification Commands
-- **Companion #6 (`companion-all-convex-shells-v1.0`):** `cd sail_kit/sail && python3 replay.py` (`~29 sec`)
-- **Companion #5 (`companion-convex-chords-overhang-v1.0`):** `cd loomb_kit/loomb && python3 replay.py` (`~3.5 min`, or `quick` `~2 sec`)
-- **Companion #4 (`companion-convex-shells-ellipses-v1.0`):** `cd carriage_kit/carriage && python3 replay.py` (`~50 sec`)
-- **Companion #3 (`companion-boundary-blades-exterior-v1.0`):** `cd wheel_kit/wheel && python3 replay.py` (`< 2 sec`)
-- **Companion #2 (`companion-microshards-trunks-v1.0`):** `cd forest_kit/forest && python3 replay.py` (`~16 sec`)
-- **Companion #1 (`companion-jones-junction-v1.0`):** `cd jones_iris/iris && python3 replay.py --current` (`~1 min`)
+### 🧭 Companions #1–#16 Quick Reference
+- **#16 (`companion-chiral-probe-exact-flux-solver-v1.0`):** `row/`, `disklaw/`
+- **#14 (`companion-open-bubbles-planar-air-networks-v1.0`):** `trace/`, `airplanar/`
+- **#13 (`companion-air-topology-curved-paths-v1.0`):** `air/`, `threshold/`, `charge/`, `orient/`, `channel/`
+- **#12 (`companion-air-flux-decidability-v1.0`):** `skin/`, `airflow/`, `watch/`, `joint/`
+- **#11 (`companion-center-square-corners-v1.0`):** `patches/`
+- **#10 (`companion-jones-rigidity-integer-intersections-v1.0`):** `cone/`, `split/`, `duet/`, `axis/`
+- **#9 (`companion-equilateral-triangle-1.600-v1.0`):** `hightri/` (`b_△ ≥ 1.600036960`), `tripod/`
+- **#8 (`companion-pure-exterior-2.6671-v1.0`):** `sill/` (`L_ext > 2.6671 > 8/3`)
+- **#7 (`companion-pure-exterior-v1.0`):** `exterior-square/` (`L + 6.9M ε > 2.6431`)
+- **#1–#6:** `iris/`, `forest/`, `wheel/`, `carriage/`, `loomb/`, `sail/`
 
 ---
 
 ## 6. Roadmap & Citation
 
-- **✅ Solved Problem — Pure Exterior Barriers (Two Independent Proofs):** Companion #7 (Green's theorem, `> 2.6431`) and Companion #8 (projective checkerboard, **`> 2.6671 > 8/3`**, interior length `> 0.000033426747`, leaked measure `> 0.000037`, multi-hole `38.2η`).
+- **🏆 Primary Track `v0.10` (`Latest`):** Unconditional 2D **`L_Q ≥ 2.2247292490`** (`Score = 101.1`, `1.115T`-pair double-verified + Ch. 123–125 sharp `λ=1`, `G+HZ`, cumulative `4/√3`) & unconditional 3D unit cube **`H²(B) > 3.2263018425`** (Ch. 126 simultaneous 4-slice coupling).
+- **✅ Solved Problem — Pure Exterior Barriers (Two Independent Proofs):** Companion #7 (`> 2.6431`) and Companion #8 (**`> 2.6671 > 8/3`**, interior length `> 0.000033426747`, leaked measure `> 0.000037`, multi-hole `38.2η`).
 - **✅ Sister-Problem Record & Equivalence:** Companion #9 pushes the unconditional full-plane equilateral triangle bound to **`b_△ ≥ 1.600036960`** (`2.095B` nodes dual-verified) and proves 6-way equivalence with linear savings at the Jones 3-way junction.
 - **✅ Complete 18-Volume Companion Monograph Library (#1–#17):** Unified in the **667-page 18-volume Grand Collected Edition** (`849` nested SHA-256 verified files) + 1-page diagram *Where the Eight Units Hide*.
-- **Primary Track — Gen-1 Finale (`A = 2.227` → `L_Q ≥ 2.2247292490` / 3D Cube `> 3.2263018425`, Promotion Pending):** Both Pass 1 (`557.4B` pairs) & Pass 2 (`1.115T` pairs, depth 35, `0` failures) + `2,049` shift & `u428` angle checks passed ([full verification log](logs/full-plane-double-audit-2.2247292490.txt), `5,735 s`); full `v0.10` kit audit and promotion to `Latest` underway.
-- **Primary Track — Gen-2 Ignition (Breaking `< 2.2473944968` → `2.30+`):** Active multi-sphere + projection-position pricing + Ch. 87/94 ordered-path & corner-window program + **Lean 4** formalization (`Spec.lean` + `#print axioms`).
+- **Primary Track — Gen-2 Ignition (Breaking `< 2.2473944968` → `2.30+`):** Active multi-sphere + projection-position pricing + integer-intersection engines + **Lean 4** formalization (`Spec.lean` + `#print axioms`).
 
 ### How to Cite
 Use GitHub's **"Cite this repository"** button (powered by [`CITATION.cff`](CITATION.cff)) or cite the specific release tag and its exact SHA-256 verification kit.

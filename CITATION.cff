@@ -8,7 +8,7 @@ authors:
   - name: "Astra (AI Research Collaborator)"
 repository-code: "https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench"
 url: "https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench"
-version: "v0.9 + companion-equilateral-triangle-1.600-v1.0"
+version: "v0.9 + companion-jones-rigidity-integer-intersections-v1.0"
 date-released: "2026-12-29"
 keywords:
   - opaque set
@@ -26,7 +26,9 @@ abstract: >-
   L_Q >= 2.2227660006 (v0.9, 724p/124ch, 1.115T-pair double-verified; Gen-1
   finale log at 2.2247292490), (2) two independent computer-assisted resolutions
   of the unit-square pure exterior barrier problem (L_ext > 2.6431 via Green's
-  theorem and L_ext > 2.6671 > 8/3 > U via projective checkerboard pricing), and
+  theorem and L_ext > 2.6671 > 8/3 > U via projective checkerboard pricing),
   (3) the unconditional full-plane equilateral-triangle record b_tri >=
   1.600036960 (2.095B-node dual-verified) paired with a 6-way equivalence to
-  linear savings at the Jones 3-way junction.
+  linear savings at the Jones 3-way junction, and (4) 6.4-degree Jones
+  neighborhood rigidity, fractional-vs-integer intersection separation, and
+  uncapped dual-arm external patching theorems.

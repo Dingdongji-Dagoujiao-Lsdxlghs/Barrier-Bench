@@ -8,7 +8,7 @@ authors:
   - name: "Astra (AI Research Collaborator)"
 repository-code: "https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench"
 url: "https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench"
-version: "v0.13-astra-2.234261370538 + companion-third-hit-inverse-distance-v1.0"
+version: "v0.13-astra-2.234261370538 + companion-one-interior-rod-two-outer-paths-v1.0"
 date-released: "2026-12-30"
 keywords:
   - opaque set

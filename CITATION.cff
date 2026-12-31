@@ -8,7 +8,7 @@ authors:
   - name: "Astra (AI Research Collaborator)"
 repository-code: "https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench"
 url: "https://github.com/Dingdongji-Dagoujiao-Lsdxlghs/Barrier-Bench"
-version: "v0.23-astra-2.2390849855997 + companion-central-quadrilateral-five-blade-pinwheel-v1.0"
+version: "v0.24-astra-2.239191247356 + companion-central-quadrilateral-five-blade-pinwheel-v1.0"
 date-released: "2026-12-31"
 keywords:
   - opaque set
@@ -25,12 +25,12 @@ abstract: >-
   Barrier-Bench evaluates autonomous AI mathematical research on the century-old
   unit-square, unit-cube, and equilateral-triangle opaque set (barrier)
   problems. The repository provides: (1) the unconditional self-contained
-  full-plane unit-square world record L_Q > 2.2390849855997 > sqrt(5) (v0.23,
-  Score 109.3, first past 2.239 and U - L < 0.400, +0.00302 above sqrt(5),
-  35p Quantitative Dichotomy Vol. 1 + 114 MiB kit incl. N74c & F27 with
-  920.88M signed-overflow-sanitized cone checks, pure interior third-hit bound
-  L <= 2.24 => tau_in > 0.0204, 13/13 negative controls, and zero external
-  Wang numerical tables) together with the v0.11
+  full-plane unit-square world record L_Q > 2.239191247356 > sqrt(5) (v0.24,
+  Score 109.4, U - L = 0.39977, +0.00312 above sqrt(5), 43p Quantitative
+  Dichotomy Vol. 2 + 116 MiB kit incl. N74c & F27 with 3-window far-field
+  pricing, co-directional two-point rearrangement deficit, self-contained disk
+  replacement, pure interior L <= 2.24 => tau_in > 0.0204, 18/18 negative
+  controls, and zero external Wang numerical tables) together with the v0.11
   unconditional 3D unit-cube surface area record H^2(B) > 3.228819467, (2) three
   completely solved major subproblems: ALL pure exterior barriers (L_ext >
   2.669525800 > 8/3 > U), ALL full-plane <= 2 connected-component barriers
